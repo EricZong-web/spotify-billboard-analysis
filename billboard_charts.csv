@@ -1,0 +1,1807 @@
+date,rank,song,artist,last-week,peak-rank,weeks-on-board
+2020-05-08,40,God's Plan,Drake,,1,1
+2020-05-15,36,God's Plan,Drake,40.0,1,2
+2020-05-22,28,God's Plan,Drake,36.0,1,3
+2020-05-29,21,God's Plan,Drake,28.0,1,4
+2020-06-05,13,God's Plan,Drake,21.0,1,5
+2020-06-12,5,God's Plan,Drake,13.0,1,6
+2020-06-19,2,God's Plan,Drake,5.0,1,7
+2020-06-26,4,God's Plan,Drake,2.0,1,8
+2020-07-03,4,God's Plan,Drake,4.0,1,9
+2020-07-10,5,God's Plan,Drake,4.0,1,10
+2020-07-17,13,God's Plan,Drake,5.0,1,11
+2020-07-24,17,God's Plan,Drake,13.0,1,12
+2020-07-31,19,God's Plan,Drake,17.0,1,13
+2020-08-07,24,God's Plan,Drake,19.0,1,14
+2020-08-14,28,God's Plan,Drake,24.0,1,15
+2020-08-21,38,God's Plan,Drake,28.0,1,16
+2020-08-28,40,God's Plan,Drake,38.0,1,17
+2020-09-04,48,God's Plan,Drake,40.0,1,18
+2020-09-11,54,God's Plan,Drake,48.0,1,19
+2020-09-18,63,God's Plan,Drake,54.0,1,20
+2020-09-25,67,God's Plan,Drake,63.0,1,21
+2020-10-02,74,God's Plan,Drake,67.0,1,22
+2020-10-09,81,God's Plan,Drake,74.0,1,23
+2020-10-16,89,God's Plan,Drake,81.0,1,24
+2019-03-29,41,Sunflower,Post Malone,,1,1
+2019-04-05,35,Sunflower,Post Malone,41.0,1,2
+2019-04-12,31,Sunflower,Post Malone,35.0,1,3
+2019-04-19,27,Sunflower,Post Malone,31.0,1,4
+2019-04-26,21,Sunflower,Post Malone,27.0,1,5
+2019-05-03,16,Sunflower,Post Malone,21.0,1,6
+2019-05-10,16,Sunflower,Post Malone,16.0,1,7
+2019-05-17,10,Sunflower,Post Malone,16.0,1,8
+2019-05-24,4,Sunflower,Post Malone,10.0,1,9
+2019-05-31,1,Sunflower,Post Malone,4.0,1,10
+2019-06-07,1,Sunflower,Post Malone,1.0,1,11
+2019-06-14,3,Sunflower,Post Malone,1.0,1,12
+2019-06-21,6,Sunflower,Post Malone,3.0,1,13
+2019-06-28,7,Sunflower,Post Malone,6.0,1,14
+2019-07-05,6,Sunflower,Post Malone,7.0,1,15
+2019-07-12,8,Sunflower,Post Malone,6.0,1,16
+2019-07-19,11,Sunflower,Post Malone,8.0,1,17
+2019-07-26,15,Sunflower,Post Malone,11.0,1,18
+2019-08-02,17,Sunflower,Post Malone,15.0,1,19
+2019-08-09,21,Sunflower,Post Malone,17.0,1,20
+2019-08-16,25,Sunflower,Post Malone,21.0,1,21
+2019-08-23,25,Sunflower,Post Malone,25.0,1,22
+2019-08-30,30,Sunflower,Post Malone,25.0,1,23
+2019-09-06,35,Sunflower,Post Malone,30.0,1,24
+2019-09-13,35,Sunflower,Post Malone,35.0,1,25
+2019-09-20,41,Sunflower,Post Malone,35.0,1,26
+2019-09-27,44,Sunflower,Post Malone,41.0,1,27
+2019-10-04,48,Sunflower,Post Malone,44.0,1,28
+2019-10-11,52,Sunflower,Post Malone,48.0,1,29
+2019-10-18,58,Sunflower,Post Malone,52.0,1,30
+2019-10-25,61,Sunflower,Post Malone,58.0,1,31
+2019-11-01,68,Sunflower,Post Malone,61.0,1,32
+2019-11-08,68,Sunflower,Post Malone,68.0,1,33
+2019-11-15,76,Sunflower,Post Malone,68.0,1,34
+2019-11-22,79,Sunflower,Post Malone,76.0,1,35
+2019-11-29,83,Sunflower,Post Malone,79.0,1,36
+2019-12-06,89,Sunflower,Post Malone,83.0,1,37
+2019-12-13,93,Sunflower,Post Malone,89.0,1,38
+2019-05-17,39,7 Rings,Ariana Grande,,1,1
+2019-05-24,36,7 Rings,Ariana Grande,39.0,1,2
+2019-05-31,27,7 Rings,Ariana Grande,36.0,1,3
+2019-06-07,23,7 Rings,Ariana Grande,27.0,1,4
+2019-06-14,12,7 Rings,Ariana Grande,23.0,1,5
+2019-06-21,9,7 Rings,Ariana Grande,12.0,1,6
+2019-06-28,1,7 Rings,Ariana Grande,9.0,1,7
+2019-07-05,1,7 Rings,Ariana Grande,1.0,1,8
+2019-07-12,6,7 Rings,Ariana Grande,1.0,1,9
+2019-07-19,4,7 Rings,Ariana Grande,6.0,1,10
+2019-07-26,8,7 Rings,Ariana Grande,4.0,1,11
+2019-08-02,11,7 Rings,Ariana Grande,8.0,1,12
+2019-08-09,18,7 Rings,Ariana Grande,11.0,1,13
+2019-08-16,19,7 Rings,Ariana Grande,18.0,1,14
+2019-08-23,27,7 Rings,Ariana Grande,19.0,1,15
+2019-08-30,28,7 Rings,Ariana Grande,27.0,1,16
+2019-09-06,34,7 Rings,Ariana Grande,28.0,1,17
+2019-09-13,43,7 Rings,Ariana Grande,34.0,1,18
+2019-09-20,46,7 Rings,Ariana Grande,43.0,1,19
+2019-09-27,51,7 Rings,Ariana Grande,46.0,1,20
+2019-10-04,58,7 Rings,Ariana Grande,51.0,1,21
+2019-10-11,67,7 Rings,Ariana Grande,58.0,1,22
+2019-10-18,73,7 Rings,Ariana Grande,67.0,1,23
+2019-10-25,77,7 Rings,Ariana Grande,73.0,1,24
+2019-11-01,87,7 Rings,Ariana Grande,77.0,1,25
+2019-11-08,91,7 Rings,Ariana Grande,87.0,1,26
+2019-01-18,43,Old Town Road,Lil Nas X,,1,1
+2019-01-25,35,Old Town Road,Lil Nas X,43.0,1,2
+2019-02-01,32,Old Town Road,Lil Nas X,35.0,1,3
+2019-02-08,28,Old Town Road,Lil Nas X,32.0,1,4
+2019-02-15,26,Old Town Road,Lil Nas X,28.0,1,5
+2019-02-22,23,Old Town Road,Lil Nas X,26.0,1,6
+2019-03-01,19,Old Town Road,Lil Nas X,23.0,1,7
+2019-03-08,12,Old Town Road,Lil Nas X,19.0,1,8
+2019-03-15,7,Old Town Road,Lil Nas X,12.0,1,9
+2019-03-22,3,Old Town Road,Lil Nas X,7.0,1,10
+2019-03-29,1,Old Town Road,Lil Nas X,3.0,1,11
+2019-04-05,3,Old Town Road,Lil Nas X,1.0,1,12
+2019-04-12,3,Old Town Road,Lil Nas X,3.0,1,13
+2019-04-19,2,Old Town Road,Lil Nas X,3.0,1,14
+2019-04-26,5,Old Town Road,Lil Nas X,2.0,1,15
+2019-05-03,8,Old Town Road,Lil Nas X,5.0,1,16
+2019-05-10,9,Old Town Road,Lil Nas X,8.0,1,17
+2019-05-17,12,Old Town Road,Lil Nas X,9.0,1,18
+2019-05-24,11,Old Town Road,Lil Nas X,12.0,1,19
+2019-05-31,17,Old Town Road,Lil Nas X,11.0,1,20
+2019-06-07,18,Old Town Road,Lil Nas X,17.0,1,21
+2019-06-14,21,Old Town Road,Lil Nas X,18.0,1,22
+2019-06-21,25,Old Town Road,Lil Nas X,21.0,1,23
+2019-06-28,26,Old Town Road,Lil Nas X,25.0,1,24
+2019-07-05,28,Old Town Road,Lil Nas X,26.0,1,25
+2019-07-12,33,Old Town Road,Lil Nas X,28.0,1,26
+2019-07-19,35,Old Town Road,Lil Nas X,33.0,1,27
+2019-07-26,37,Old Town Road,Lil Nas X,35.0,1,28
+2019-08-02,41,Old Town Road,Lil Nas X,37.0,1,29
+2019-08-09,45,Old Town Road,Lil Nas X,41.0,1,30
+2019-08-16,50,Old Town Road,Lil Nas X,45.0,1,31
+2019-08-23,51,Old Town Road,Lil Nas X,50.0,1,32
+2019-08-30,56,Old Town Road,Lil Nas X,51.0,1,33
+2019-09-06,63,Old Town Road,Lil Nas X,56.0,1,34
+2019-09-13,65,Old Town Road,Lil Nas X,63.0,1,35
+2019-09-20,68,Old Town Road,Lil Nas X,65.0,1,36
+2019-09-27,71,Old Town Road,Lil Nas X,68.0,1,37
+2019-10-04,76,Old Town Road,Lil Nas X,71.0,1,38
+2019-10-11,82,Old Town Road,Lil Nas X,76.0,1,39
+2019-10-18,84,Old Town Road,Lil Nas X,82.0,1,40
+2019-10-25,91,Old Town Road,Lil Nas X,84.0,1,41
+2019-11-01,93,Old Town Road,Lil Nas X,91.0,1,42
+2019-09-06,42,Blinding Lights,The Weeknd,,1,1
+2019-09-13,35,Blinding Lights,The Weeknd,42.0,1,2
+2019-09-20,34,Blinding Lights,The Weeknd,35.0,1,3
+2019-09-27,31,Blinding Lights,The Weeknd,34.0,1,4
+2019-10-04,25,Blinding Lights,The Weeknd,31.0,1,5
+2019-10-11,23,Blinding Lights,The Weeknd,25.0,1,6
+2019-10-18,21,Blinding Lights,The Weeknd,23.0,1,7
+2019-10-25,18,Blinding Lights,The Weeknd,21.0,1,8
+2019-11-01,15,Blinding Lights,The Weeknd,18.0,1,9
+2019-11-08,13,Blinding Lights,The Weeknd,15.0,1,10
+2019-11-15,8,Blinding Lights,The Weeknd,13.0,1,11
+2019-11-22,6,Blinding Lights,The Weeknd,8.0,1,12
+2019-11-29,1,Blinding Lights,The Weeknd,6.0,1,13
+2019-12-06,1,Blinding Lights,The Weeknd,1.0,1,14
+2019-12-13,1,Blinding Lights,The Weeknd,1.0,1,15
+2019-12-20,2,Blinding Lights,The Weeknd,1.0,1,16
+2019-12-27,3,Blinding Lights,The Weeknd,2.0,1,17
+2020-01-03,8,Blinding Lights,The Weeknd,3.0,1,18
+2020-01-10,8,Blinding Lights,The Weeknd,8.0,1,19
+2020-01-17,10,Blinding Lights,The Weeknd,8.0,1,20
+2020-01-24,9,Blinding Lights,The Weeknd,10.0,1,21
+2020-01-31,13,Blinding Lights,The Weeknd,9.0,1,22
+2020-02-07,14,Blinding Lights,The Weeknd,13.0,1,23
+2020-02-14,16,Blinding Lights,The Weeknd,14.0,1,24
+2020-02-21,18,Blinding Lights,The Weeknd,16.0,1,25
+2020-02-28,21,Blinding Lights,The Weeknd,18.0,1,26
+2020-03-06,23,Blinding Lights,The Weeknd,21.0,1,27
+2020-03-13,29,Blinding Lights,The Weeknd,23.0,1,28
+2020-03-20,31,Blinding Lights,The Weeknd,29.0,1,29
+2020-03-27,33,Blinding Lights,The Weeknd,31.0,1,30
+2020-04-03,37,Blinding Lights,The Weeknd,33.0,1,31
+2020-04-10,39,Blinding Lights,The Weeknd,37.0,1,32
+2020-04-17,43,Blinding Lights,The Weeknd,39.0,1,33
+2020-04-24,44,Blinding Lights,The Weeknd,43.0,1,34
+2020-05-01,48,Blinding Lights,The Weeknd,44.0,1,35
+2020-05-08,50,Blinding Lights,The Weeknd,48.0,1,36
+2020-05-15,55,Blinding Lights,The Weeknd,50.0,1,37
+2020-05-22,56,Blinding Lights,The Weeknd,55.0,1,38
+2020-05-29,62,Blinding Lights,The Weeknd,56.0,1,39
+2020-06-05,64,Blinding Lights,The Weeknd,62.0,1,40
+2020-06-12,69,Blinding Lights,The Weeknd,64.0,1,41
+2020-06-19,70,Blinding Lights,The Weeknd,69.0,1,42
+2020-06-26,78,Blinding Lights,The Weeknd,70.0,1,43
+2020-07-03,79,Blinding Lights,The Weeknd,78.0,1,44
+2020-07-10,84,Blinding Lights,The Weeknd,79.0,1,45
+2020-07-17,86,Blinding Lights,The Weeknd,84.0,1,46
+2020-07-24,93,Blinding Lights,The Weeknd,86.0,1,47
+2020-07-31,96,Blinding Lights,The Weeknd,93.0,1,48
+2019-03-15,42,Rockstar,DaBaby,,1,1
+2019-03-22,35,Rockstar,DaBaby,42.0,1,2
+2019-03-29,30,Rockstar,DaBaby,35.0,1,3
+2019-04-05,24,Rockstar,DaBaby,30.0,1,4
+2019-04-12,23,Rockstar,DaBaby,24.0,1,5
+2019-04-19,14,Rockstar,DaBaby,23.0,1,6
+2019-04-26,12,Rockstar,DaBaby,14.0,1,7
+2019-05-03,5,Rockstar,DaBaby,12.0,1,8
+2019-05-10,2,Rockstar,DaBaby,5.0,1,9
+2019-05-17,2,Rockstar,DaBaby,2.0,1,10
+2019-05-24,3,Rockstar,DaBaby,2.0,1,11
+2019-05-31,5,Rockstar,DaBaby,3.0,1,12
+2019-06-07,8,Rockstar,DaBaby,5.0,1,13
+2019-06-14,9,Rockstar,DaBaby,8.0,1,14
+2019-06-21,14,Rockstar,DaBaby,9.0,1,15
+2019-06-28,16,Rockstar,DaBaby,14.0,1,16
+2019-07-05,19,Rockstar,DaBaby,16.0,1,17
+2019-07-12,24,Rockstar,DaBaby,19.0,1,18
+2019-07-19,29,Rockstar,DaBaby,24.0,1,19
+2019-07-26,33,Rockstar,DaBaby,29.0,1,20
+2019-08-02,37,Rockstar,DaBaby,33.0,1,21
+2019-08-09,39,Rockstar,DaBaby,37.0,1,22
+2019-08-16,46,Rockstar,DaBaby,39.0,1,23
+2019-08-23,50,Rockstar,DaBaby,46.0,1,24
+2019-08-30,54,Rockstar,DaBaby,50.0,1,25
+2019-09-06,62,Rockstar,DaBaby,54.0,1,26
+2019-09-13,65,Rockstar,DaBaby,62.0,1,27
+2019-09-20,70,Rockstar,DaBaby,65.0,1,28
+2019-09-27,77,Rockstar,DaBaby,70.0,1,29
+2019-10-04,82,Rockstar,DaBaby,77.0,1,30
+2019-10-11,89,Rockstar,DaBaby,82.0,1,31
+2019-10-18,93,Rockstar,DaBaby,89.0,1,32
+2019-08-09,43,Watermelon Sugar,Harry Styles,,1,1
+2019-08-16,35,Watermelon Sugar,Harry Styles,43.0,1,2
+2019-08-23,31,Watermelon Sugar,Harry Styles,35.0,1,3
+2019-08-30,23,Watermelon Sugar,Harry Styles,31.0,1,4
+2019-09-06,18,Watermelon Sugar,Harry Styles,23.0,1,5
+2019-09-13,11,Watermelon Sugar,Harry Styles,18.0,1,6
+2019-09-20,8,Watermelon Sugar,Harry Styles,11.0,1,7
+2019-09-27,3,Watermelon Sugar,Harry Styles,8.0,1,8
+2019-10-04,3,Watermelon Sugar,Harry Styles,3.0,1,9
+2019-10-11,1,Watermelon Sugar,Harry Styles,3.0,1,10
+2019-10-18,5,Watermelon Sugar,Harry Styles,1.0,1,11
+2019-10-25,10,Watermelon Sugar,Harry Styles,5.0,1,12
+2019-11-01,9,Watermelon Sugar,Harry Styles,10.0,1,13
+2019-11-08,13,Watermelon Sugar,Harry Styles,9.0,1,14
+2019-11-15,19,Watermelon Sugar,Harry Styles,13.0,1,15
+2019-11-22,23,Watermelon Sugar,Harry Styles,19.0,1,16
+2019-11-29,23,Watermelon Sugar,Harry Styles,23.0,1,17
+2019-12-06,29,Watermelon Sugar,Harry Styles,23.0,1,18
+2019-12-13,32,Watermelon Sugar,Harry Styles,29.0,1,19
+2019-12-20,40,Watermelon Sugar,Harry Styles,32.0,1,20
+2019-12-27,43,Watermelon Sugar,Harry Styles,40.0,1,21
+2020-01-03,47,Watermelon Sugar,Harry Styles,43.0,1,22
+2020-01-10,54,Watermelon Sugar,Harry Styles,47.0,1,23
+2020-01-17,59,Watermelon Sugar,Harry Styles,54.0,1,24
+2020-01-24,62,Watermelon Sugar,Harry Styles,59.0,1,25
+2020-01-31,67,Watermelon Sugar,Harry Styles,62.0,1,26
+2020-02-07,74,Watermelon Sugar,Harry Styles,67.0,1,27
+2020-02-14,80,Watermelon Sugar,Harry Styles,74.0,1,28
+2020-02-21,85,Watermelon Sugar,Harry Styles,80.0,1,29
+2020-02-28,91,Watermelon Sugar,Harry Styles,85.0,1,30
+2020-09-11,65,Positions,Ariana Grande,,25,1
+2020-09-18,58,Positions,Ariana Grande,65.0,25,2
+2020-09-25,49,Positions,Ariana Grande,58.0,25,3
+2020-10-02,46,Positions,Ariana Grande,49.0,25,4
+2020-10-09,39,Positions,Ariana Grande,46.0,25,5
+2020-10-16,30,Positions,Ariana Grande,39.0,25,6
+2020-10-23,27,Positions,Ariana Grande,30.0,25,7
+2020-10-30,24,Positions,Ariana Grande,27.0,25,8
+2020-11-06,26,Positions,Ariana Grande,24.0,25,9
+2020-11-13,32,Positions,Ariana Grande,26.0,25,10
+2020-11-20,30,Positions,Ariana Grande,32.0,25,11
+2020-11-27,36,Positions,Ariana Grande,30.0,25,12
+2020-12-04,38,Positions,Ariana Grande,36.0,25,13
+2020-12-11,45,Positions,Ariana Grande,38.0,25,14
+2020-12-18,47,Positions,Ariana Grande,45.0,25,15
+2020-12-25,50,Positions,Ariana Grande,47.0,25,16
+2021-01-01,57,Positions,Ariana Grande,50.0,25,17
+2021-01-08,58,Positions,Ariana Grande,57.0,25,18
+2021-01-15,64,Positions,Ariana Grande,58.0,25,19
+2021-01-22,70,Positions,Ariana Grande,64.0,25,20
+2021-01-29,78,Positions,Ariana Grande,70.0,25,21
+2021-02-05,82,Positions,Ariana Grande,78.0,25,22
+2021-02-12,87,Positions,Ariana Grande,82.0,25,23
+2021-02-19,91,Positions,Ariana Grande,87.0,25,24
+2020-10-16,46,Mood,24kGoldn,,5,1
+2020-10-23,37,Mood,24kGoldn,46.0,5,2
+2020-10-30,32,Mood,24kGoldn,37.0,5,3
+2020-11-06,26,Mood,24kGoldn,32.0,5,4
+2020-11-13,22,Mood,24kGoldn,26.0,5,5
+2020-11-20,17,Mood,24kGoldn,22.0,5,6
+2020-11-27,12,Mood,24kGoldn,17.0,5,7
+2020-12-04,6,Mood,24kGoldn,12.0,5,8
+2020-12-11,4,Mood,24kGoldn,6.0,5,9
+2020-12-18,9,Mood,24kGoldn,4.0,5,10
+2020-12-25,11,Mood,24kGoldn,9.0,5,11
+2021-01-01,13,Mood,24kGoldn,11.0,5,12
+2021-01-08,18,Mood,24kGoldn,13.0,5,13
+2021-01-15,18,Mood,24kGoldn,18.0,5,14
+2021-01-22,24,Mood,24kGoldn,18.0,5,15
+2021-01-29,29,Mood,24kGoldn,24.0,5,16
+2021-02-05,30,Mood,24kGoldn,29.0,5,17
+2021-02-12,38,Mood,24kGoldn,30.0,5,18
+2021-02-19,43,Mood,24kGoldn,38.0,5,19
+2021-02-26,47,Mood,24kGoldn,43.0,5,20
+2021-03-05,50,Mood,24kGoldn,47.0,5,21
+2021-03-12,57,Mood,24kGoldn,50.0,5,22
+2021-03-19,60,Mood,24kGoldn,57.0,5,23
+2021-03-26,66,Mood,24kGoldn,60.0,5,24
+2021-04-02,73,Mood,24kGoldn,66.0,5,25
+2021-04-09,82,Mood,24kGoldn,73.0,5,26
+2021-04-16,87,Mood,24kGoldn,82.0,5,27
+2021-04-23,94,Mood,24kGoldn,87.0,5,28
+2021-06-11,47,Dakiti,Bad Bunny,,8,1
+2021-06-18,39,Dakiti,Bad Bunny,47.0,8,2
+2021-06-25,30,Dakiti,Bad Bunny,39.0,8,3
+2021-07-02,24,Dakiti,Bad Bunny,30.0,8,4
+2021-07-09,15,Dakiti,Bad Bunny,24.0,8,5
+2021-07-16,8,Dakiti,Bad Bunny,15.0,8,6
+2021-07-23,8,Dakiti,Bad Bunny,8.0,8,7
+2021-07-30,14,Dakiti,Bad Bunny,8.0,8,8
+2021-08-06,18,Dakiti,Bad Bunny,14.0,8,9
+2021-08-13,18,Dakiti,Bad Bunny,18.0,8,10
+2021-08-20,23,Dakiti,Bad Bunny,18.0,8,11
+2021-08-27,31,Dakiti,Bad Bunny,23.0,8,12
+2021-09-03,36,Dakiti,Bad Bunny,31.0,8,13
+2021-09-10,44,Dakiti,Bad Bunny,36.0,8,14
+2021-09-17,48,Dakiti,Bad Bunny,44.0,8,15
+2021-09-24,59,Dakiti,Bad Bunny,48.0,8,16
+2021-10-01,66,Dakiti,Bad Bunny,59.0,8,17
+2021-10-08,72,Dakiti,Bad Bunny,66.0,8,18
+2021-10-15,82,Dakiti,Bad Bunny,72.0,8,19
+2021-10-22,89,Dakiti,Bad Bunny,82.0,8,20
+2020-02-28,56,Therefore I Am,Billie Eilish,,18,1
+2020-03-06,51,Therefore I Am,Billie Eilish,56.0,18,2
+2020-03-13,41,Therefore I Am,Billie Eilish,51.0,18,3
+2020-03-20,33,Therefore I Am,Billie Eilish,41.0,18,4
+2020-03-27,25,Therefore I Am,Billie Eilish,33.0,18,5
+2020-04-03,16,Therefore I Am,Billie Eilish,25.0,18,6
+2020-04-10,19,Therefore I Am,Billie Eilish,16.0,18,7
+2020-04-17,20,Therefore I Am,Billie Eilish,19.0,18,8
+2020-04-24,22,Therefore I Am,Billie Eilish,20.0,18,9
+2020-05-01,28,Therefore I Am,Billie Eilish,22.0,18,10
+2020-05-08,33,Therefore I Am,Billie Eilish,28.0,18,11
+2020-05-15,33,Therefore I Am,Billie Eilish,33.0,18,12
+2020-05-22,41,Therefore I Am,Billie Eilish,33.0,18,13
+2020-05-29,43,Therefore I Am,Billie Eilish,41.0,18,14
+2020-06-05,48,Therefore I Am,Billie Eilish,43.0,18,15
+2020-06-12,52,Therefore I Am,Billie Eilish,48.0,18,16
+2020-06-19,62,Therefore I Am,Billie Eilish,52.0,18,17
+2020-06-26,65,Therefore I Am,Billie Eilish,62.0,18,18
+2020-07-03,73,Therefore I Am,Billie Eilish,65.0,18,19
+2020-07-10,79,Therefore I Am,Billie Eilish,73.0,18,20
+2020-07-17,85,Therefore I Am,Billie Eilish,79.0,18,21
+2020-07-24,91,Therefore I Am,Billie Eilish,85.0,18,22
+2019-01-18,45,Levitating,Dua Lipa,,3,1
+2019-01-25,37,Levitating,Dua Lipa,45.0,3,2
+2019-02-01,35,Levitating,Dua Lipa,37.0,3,3
+2019-02-08,29,Levitating,Dua Lipa,35.0,3,4
+2019-02-15,25,Levitating,Dua Lipa,29.0,3,5
+2019-02-22,17,Levitating,Dua Lipa,25.0,3,6
+2019-03-01,14,Levitating,Dua Lipa,17.0,3,7
+2019-03-08,6,Levitating,Dua Lipa,14.0,3,8
+2019-03-15,3,Levitating,Dua Lipa,6.0,3,9
+2019-03-22,2,Levitating,Dua Lipa,3.0,3,10
+2019-03-29,4,Levitating,Dua Lipa,2.0,3,11
+2019-04-05,5,Levitating,Dua Lipa,4.0,3,12
+2019-04-12,9,Levitating,Dua Lipa,5.0,3,13
+2019-04-19,9,Levitating,Dua Lipa,9.0,3,14
+2019-04-26,15,Levitating,Dua Lipa,9.0,3,15
+2019-05-03,14,Levitating,Dua Lipa,15.0,3,16
+2019-05-10,20,Levitating,Dua Lipa,14.0,3,17
+2019-05-17,21,Levitating,Dua Lipa,20.0,3,18
+2019-05-24,26,Levitating,Dua Lipa,21.0,3,19
+2019-05-31,28,Levitating,Dua Lipa,26.0,3,20
+2019-06-07,35,Levitating,Dua Lipa,28.0,3,21
+2019-06-14,37,Levitating,Dua Lipa,35.0,3,22
+2019-06-21,40,Levitating,Dua Lipa,37.0,3,23
+2019-06-28,45,Levitating,Dua Lipa,40.0,3,24
+2019-07-05,47,Levitating,Dua Lipa,45.0,3,25
+2019-07-12,55,Levitating,Dua Lipa,47.0,3,26
+2019-07-19,57,Levitating,Dua Lipa,55.0,3,27
+2019-07-26,65,Levitating,Dua Lipa,57.0,3,28
+2019-08-02,66,Levitating,Dua Lipa,65.0,3,29
+2019-08-09,72,Levitating,Dua Lipa,66.0,3,30
+2019-08-16,76,Levitating,Dua Lipa,72.0,3,31
+2019-08-23,85,Levitating,Dua Lipa,76.0,3,32
+2019-08-30,88,Levitating,Dua Lipa,85.0,3,33
+2019-09-06,96,Levitating,Dua Lipa,88.0,3,34
+2019-07-05,41,drivers license,Olivia Rodrigo,,1,1
+2019-07-12,37,drivers license,Olivia Rodrigo,41.0,1,2
+2019-07-19,29,drivers license,Olivia Rodrigo,37.0,1,3
+2019-07-26,22,drivers license,Olivia Rodrigo,29.0,1,4
+2019-08-02,18,drivers license,Olivia Rodrigo,22.0,1,5
+2019-08-09,11,drivers license,Olivia Rodrigo,18.0,1,6
+2019-08-16,5,drivers license,Olivia Rodrigo,11.0,1,7
+2019-08-23,2,drivers license,Olivia Rodrigo,5.0,1,8
+2019-08-30,1,drivers license,Olivia Rodrigo,2.0,1,9
+2019-09-06,3,drivers license,Olivia Rodrigo,1.0,1,10
+2019-09-13,7,drivers license,Olivia Rodrigo,3.0,1,11
+2019-09-20,10,drivers license,Olivia Rodrigo,7.0,1,12
+2019-09-27,11,drivers license,Olivia Rodrigo,10.0,1,13
+2019-10-04,18,drivers license,Olivia Rodrigo,11.0,1,14
+2019-10-11,22,drivers license,Olivia Rodrigo,18.0,1,15
+2019-10-18,25,drivers license,Olivia Rodrigo,22.0,1,16
+2019-10-25,27,drivers license,Olivia Rodrigo,25.0,1,17
+2019-11-01,35,drivers license,Olivia Rodrigo,27.0,1,18
+2019-11-08,37,drivers license,Olivia Rodrigo,35.0,1,19
+2019-11-15,42,drivers license,Olivia Rodrigo,37.0,1,20
+2019-11-22,50,drivers license,Olivia Rodrigo,42.0,1,21
+2019-11-29,55,drivers license,Olivia Rodrigo,50.0,1,22
+2019-12-06,58,drivers license,Olivia Rodrigo,55.0,1,23
+2019-12-13,68,drivers license,Olivia Rodrigo,58.0,1,24
+2019-12-20,75,drivers license,Olivia Rodrigo,68.0,1,25
+2019-12-27,81,drivers license,Olivia Rodrigo,75.0,1,26
+2020-01-03,86,drivers license,Olivia Rodrigo,81.0,1,27
+2020-01-10,92,drivers license,Olivia Rodrigo,86.0,1,28
+2020-05-01,42,Good 4 U,Olivia Rodrigo,,1,1
+2020-05-08,36,Good 4 U,Olivia Rodrigo,42.0,1,2
+2020-05-15,25,Good 4 U,Olivia Rodrigo,36.0,1,3
+2020-05-22,23,Good 4 U,Olivia Rodrigo,25.0,1,4
+2020-05-29,13,Good 4 U,Olivia Rodrigo,23.0,1,5
+2020-06-05,6,Good 4 U,Olivia Rodrigo,13.0,1,6
+2020-06-12,2,Good 4 U,Olivia Rodrigo,6.0,1,7
+2020-06-19,2,Good 4 U,Olivia Rodrigo,2.0,1,8
+2020-06-26,5,Good 4 U,Olivia Rodrigo,2.0,1,9
+2020-07-03,9,Good 4 U,Olivia Rodrigo,5.0,1,10
+2020-07-10,9,Good 4 U,Olivia Rodrigo,9.0,1,11
+2020-07-17,16,Good 4 U,Olivia Rodrigo,9.0,1,12
+2020-07-24,20,Good 4 U,Olivia Rodrigo,16.0,1,13
+2020-07-31,26,Good 4 U,Olivia Rodrigo,20.0,1,14
+2020-08-07,29,Good 4 U,Olivia Rodrigo,26.0,1,15
+2020-08-14,38,Good 4 U,Olivia Rodrigo,29.0,1,16
+2020-08-21,43,Good 4 U,Olivia Rodrigo,38.0,1,17
+2020-08-28,50,Good 4 U,Olivia Rodrigo,43.0,1,18
+2020-09-04,56,Good 4 U,Olivia Rodrigo,50.0,1,19
+2020-09-11,63,Good 4 U,Olivia Rodrigo,56.0,1,20
+2020-09-18,70,Good 4 U,Olivia Rodrigo,63.0,1,21
+2020-09-25,74,Good 4 U,Olivia Rodrigo,70.0,1,22
+2020-10-02,83,Good 4 U,Olivia Rodrigo,74.0,1,23
+2020-10-09,93,Good 4 U,Olivia Rodrigo,83.0,1,24
+2019-07-05,41,Stay,The Kid LAROI & Justin Bieber,,1,1
+2019-07-12,38,Stay,The Kid LAROI & Justin Bieber,41.0,1,2
+2019-07-19,32,Stay,The Kid LAROI & Justin Bieber,38.0,1,3
+2019-07-26,28,Stay,The Kid LAROI & Justin Bieber,32.0,1,4
+2019-08-02,20,Stay,The Kid LAROI & Justin Bieber,28.0,1,5
+2019-08-09,14,Stay,The Kid LAROI & Justin Bieber,20.0,1,6
+2019-08-16,12,Stay,The Kid LAROI & Justin Bieber,14.0,1,7
+2019-08-23,7,Stay,The Kid LAROI & Justin Bieber,12.0,1,8
+2019-08-30,1,Stay,The Kid LAROI & Justin Bieber,7.0,1,9
+2019-09-06,3,Stay,The Kid LAROI & Justin Bieber,1.0,1,10
+2019-09-13,1,Stay,The Kid LAROI & Justin Bieber,3.0,1,11
+2019-09-20,6,Stay,The Kid LAROI & Justin Bieber,1.0,1,12
+2019-09-27,5,Stay,The Kid LAROI & Justin Bieber,6.0,1,13
+2019-10-04,11,Stay,The Kid LAROI & Justin Bieber,5.0,1,14
+2019-10-11,15,Stay,The Kid LAROI & Justin Bieber,11.0,1,15
+2019-10-18,17,Stay,The Kid LAROI & Justin Bieber,15.0,1,16
+2019-10-25,21,Stay,The Kid LAROI & Justin Bieber,17.0,1,17
+2019-11-01,23,Stay,The Kid LAROI & Justin Bieber,21.0,1,18
+2019-11-08,29,Stay,The Kid LAROI & Justin Bieber,23.0,1,19
+2019-11-15,30,Stay,The Kid LAROI & Justin Bieber,29.0,1,20
+2019-11-22,35,Stay,The Kid LAROI & Justin Bieber,30.0,1,21
+2019-11-29,42,Stay,The Kid LAROI & Justin Bieber,35.0,1,22
+2019-12-06,44,Stay,The Kid LAROI & Justin Bieber,42.0,1,23
+2019-12-13,51,Stay,The Kid LAROI & Justin Bieber,44.0,1,24
+2019-12-20,53,Stay,The Kid LAROI & Justin Bieber,51.0,1,25
+2019-12-27,60,Stay,The Kid LAROI & Justin Bieber,53.0,1,26
+2020-01-03,64,Stay,The Kid LAROI & Justin Bieber,60.0,1,27
+2020-01-10,71,Stay,The Kid LAROI & Justin Bieber,64.0,1,28
+2020-01-17,78,Stay,The Kid LAROI & Justin Bieber,71.0,1,29
+2020-01-24,80,Stay,The Kid LAROI & Justin Bieber,78.0,1,30
+2020-01-31,85,Stay,The Kid LAROI & Justin Bieber,80.0,1,31
+2020-02-07,95,Stay,The Kid LAROI & Justin Bieber,85.0,1,32
+2020-05-22,42,Industry Baby,Lil Nas X,,2,1
+2020-05-29,34,Industry Baby,Lil Nas X,42.0,2,2
+2020-06-05,28,Industry Baby,Lil Nas X,34.0,2,3
+2020-06-12,20,Industry Baby,Lil Nas X,28.0,2,4
+2020-06-19,17,Industry Baby,Lil Nas X,20.0,2,5
+2020-06-26,10,Industry Baby,Lil Nas X,17.0,2,6
+2020-07-03,2,Industry Baby,Lil Nas X,10.0,2,7
+2020-07-10,3,Industry Baby,Lil Nas X,2.0,2,8
+2020-07-17,4,Industry Baby,Lil Nas X,3.0,2,9
+2020-07-24,9,Industry Baby,Lil Nas X,4.0,2,10
+2020-07-31,13,Industry Baby,Lil Nas X,9.0,2,11
+2020-08-07,15,Industry Baby,Lil Nas X,13.0,2,12
+2020-08-14,21,Industry Baby,Lil Nas X,15.0,2,13
+2020-08-21,23,Industry Baby,Lil Nas X,21.0,2,14
+2020-08-28,32,Industry Baby,Lil Nas X,23.0,2,15
+2020-09-04,35,Industry Baby,Lil Nas X,32.0,2,16
+2020-09-11,43,Industry Baby,Lil Nas X,35.0,2,17
+2020-09-18,50,Industry Baby,Lil Nas X,43.0,2,18
+2020-09-25,55,Industry Baby,Lil Nas X,50.0,2,19
+2020-10-02,60,Industry Baby,Lil Nas X,55.0,2,20
+2020-10-09,71,Industry Baby,Lil Nas X,60.0,2,21
+2020-10-16,78,Industry Baby,Lil Nas X,71.0,2,22
+2020-10-23,83,Industry Baby,Lil Nas X,78.0,2,23
+2020-10-30,91,Industry Baby,Lil Nas X,83.0,2,24
+2020-07-03,41,Easy On Me,Adele,,1,1
+2020-07-10,31,Easy On Me,Adele,41.0,1,2
+2020-07-17,24,Easy On Me,Adele,31.0,1,3
+2020-07-24,15,Easy On Me,Adele,24.0,1,4
+2020-07-31,10,Easy On Me,Adele,15.0,1,5
+2020-08-07,3,Easy On Me,Adele,10.0,1,6
+2020-08-14,1,Easy On Me,Adele,3.0,1,7
+2020-08-21,7,Easy On Me,Adele,1.0,1,8
+2020-08-28,8,Easy On Me,Adele,7.0,1,9
+2020-09-04,15,Easy On Me,Adele,8.0,1,10
+2020-09-11,19,Easy On Me,Adele,15.0,1,11
+2020-09-18,27,Easy On Me,Adele,19.0,1,12
+2020-09-25,33,Easy On Me,Adele,27.0,1,13
+2020-10-02,41,Easy On Me,Adele,33.0,1,14
+2020-10-09,46,Easy On Me,Adele,41.0,1,15
+2020-10-16,53,Easy On Me,Adele,46.0,1,16
+2020-10-23,61,Easy On Me,Adele,53.0,1,17
+2020-10-30,70,Easy On Me,Adele,61.0,1,18
+2020-11-06,78,Easy On Me,Adele,70.0,1,19
+2020-11-13,90,Easy On Me,Adele,78.0,1,20
+2019-09-20,42,Lucid Dreams,Juice WRLD,,2,1
+2019-09-27,36,Lucid Dreams,Juice WRLD,42.0,2,2
+2019-10-04,29,Lucid Dreams,Juice WRLD,36.0,2,3
+2019-10-11,23,Lucid Dreams,Juice WRLD,29.0,2,4
+2019-10-18,17,Lucid Dreams,Juice WRLD,23.0,2,5
+2019-10-25,14,Lucid Dreams,Juice WRLD,17.0,2,6
+2019-11-01,5,Lucid Dreams,Juice WRLD,14.0,2,7
+2019-11-08,2,Lucid Dreams,Juice WRLD,5.0,2,8
+2019-11-15,1,Lucid Dreams,Juice WRLD,2.0,2,9
+2019-11-22,5,Lucid Dreams,Juice WRLD,1.0,2,10
+2019-11-29,5,Lucid Dreams,Juice WRLD,5.0,2,11
+2019-12-06,7,Lucid Dreams,Juice WRLD,5.0,2,12
+2019-12-13,11,Lucid Dreams,Juice WRLD,7.0,2,13
+2019-12-20,15,Lucid Dreams,Juice WRLD,11.0,2,14
+2019-12-27,17,Lucid Dreams,Juice WRLD,15.0,2,15
+2020-01-03,20,Lucid Dreams,Juice WRLD,17.0,2,16
+2020-01-10,26,Lucid Dreams,Juice WRLD,20.0,2,17
+2020-01-17,29,Lucid Dreams,Juice WRLD,26.0,2,18
+2020-01-24,32,Lucid Dreams,Juice WRLD,29.0,2,19
+2020-01-31,40,Lucid Dreams,Juice WRLD,32.0,2,20
+2020-02-07,43,Lucid Dreams,Juice WRLD,40.0,2,21
+2020-02-14,49,Lucid Dreams,Juice WRLD,43.0,2,22
+2020-02-21,54,Lucid Dreams,Juice WRLD,49.0,2,23
+2020-02-28,59,Lucid Dreams,Juice WRLD,54.0,2,24
+2020-03-06,64,Lucid Dreams,Juice WRLD,59.0,2,25
+2020-03-13,67,Lucid Dreams,Juice WRLD,64.0,2,26
+2020-03-20,74,Lucid Dreams,Juice WRLD,67.0,2,27
+2020-03-27,79,Lucid Dreams,Juice WRLD,74.0,2,28
+2020-04-03,86,Lucid Dreams,Juice WRLD,79.0,2,29
+2020-04-10,94,Lucid Dreams,Juice WRLD,86.0,2,30
+2021-02-05,39,Without Me,Halsey,,1,1
+2021-02-12,37,Without Me,Halsey,39.0,1,2
+2021-02-19,33,Without Me,Halsey,37.0,1,3
+2021-02-26,27,Without Me,Halsey,33.0,1,4
+2021-03-05,22,Without Me,Halsey,27.0,1,5
+2021-03-12,15,Without Me,Halsey,22.0,1,6
+2021-03-19,13,Without Me,Halsey,15.0,1,7
+2021-03-26,7,Without Me,Halsey,13.0,1,8
+2021-04-02,2,Without Me,Halsey,7.0,1,9
+2021-04-09,3,Without Me,Halsey,2.0,1,10
+2021-04-16,5,Without Me,Halsey,3.0,1,11
+2021-04-23,3,Without Me,Halsey,5.0,1,12
+2021-04-30,6,Without Me,Halsey,3.0,1,13
+2021-05-07,12,Without Me,Halsey,6.0,1,14
+2021-05-14,15,Without Me,Halsey,12.0,1,15
+2021-05-21,16,Without Me,Halsey,15.0,1,16
+2021-05-28,22,Without Me,Halsey,16.0,1,17
+2021-06-04,22,Without Me,Halsey,22.0,1,18
+2021-06-11,28,Without Me,Halsey,22.0,1,19
+2021-06-18,32,Without Me,Halsey,28.0,1,20
+2021-06-25,37,Without Me,Halsey,32.0,1,21
+2021-07-02,41,Without Me,Halsey,37.0,1,22
+2021-07-09,45,Without Me,Halsey,41.0,1,23
+2021-07-16,51,Without Me,Halsey,45.0,1,24
+2021-07-23,55,Without Me,Halsey,51.0,1,25
+2021-07-30,58,Without Me,Halsey,55.0,1,26
+2021-08-06,66,Without Me,Halsey,58.0,1,27
+2021-08-13,72,Without Me,Halsey,66.0,1,28
+2021-08-20,77,Without Me,Halsey,72.0,1,29
+2021-08-27,82,Without Me,Halsey,77.0,1,30
+2021-09-03,86,Without Me,Halsey,82.0,1,31
+2021-09-10,92,Without Me,Halsey,86.0,1,32
+2019-01-11,43,Circles,Post Malone,,1,1
+2019-01-18,35,Circles,Post Malone,43.0,1,2
+2019-01-25,31,Circles,Post Malone,35.0,1,3
+2019-02-01,25,Circles,Post Malone,31.0,1,4
+2019-02-08,25,Circles,Post Malone,25.0,1,5
+2019-02-15,20,Circles,Post Malone,25.0,1,6
+2019-02-22,13,Circles,Post Malone,20.0,1,7
+2019-03-01,8,Circles,Post Malone,13.0,1,8
+2019-03-08,4,Circles,Post Malone,8.0,1,9
+2019-03-15,1,Circles,Post Malone,4.0,1,10
+2019-03-22,2,Circles,Post Malone,1.0,1,11
+2019-03-29,2,Circles,Post Malone,2.0,1,12
+2019-04-05,6,Circles,Post Malone,2.0,1,13
+2019-04-12,4,Circles,Post Malone,6.0,1,14
+2019-04-19,9,Circles,Post Malone,4.0,1,15
+2019-04-26,8,Circles,Post Malone,9.0,1,16
+2019-05-03,14,Circles,Post Malone,8.0,1,17
+2019-05-10,17,Circles,Post Malone,14.0,1,18
+2019-05-17,16,Circles,Post Malone,17.0,1,19
+2019-05-24,19,Circles,Post Malone,16.0,1,20
+2019-05-31,22,Circles,Post Malone,19.0,1,21
+2019-06-07,29,Circles,Post Malone,22.0,1,22
+2019-06-14,29,Circles,Post Malone,29.0,1,23
+2019-06-21,32,Circles,Post Malone,29.0,1,24
+2019-06-28,38,Circles,Post Malone,32.0,1,25
+2019-07-05,43,Circles,Post Malone,38.0,1,26
+2019-07-12,45,Circles,Post Malone,43.0,1,27
+2019-07-19,49,Circles,Post Malone,45.0,1,28
+2019-07-26,54,Circles,Post Malone,49.0,1,29
+2019-08-02,56,Circles,Post Malone,54.0,1,30
+2019-08-09,60,Circles,Post Malone,56.0,1,31
+2019-08-16,68,Circles,Post Malone,60.0,1,32
+2019-08-23,68,Circles,Post Malone,68.0,1,33
+2019-08-30,77,Circles,Post Malone,68.0,1,34
+2019-09-06,80,Circles,Post Malone,77.0,1,35
+2019-09-13,83,Circles,Post Malone,80.0,1,36
+2019-09-20,90,Circles,Post Malone,83.0,1,37
+2019-09-27,93,Circles,Post Malone,90.0,1,38
+2021-03-12,42,WAP,Cardi B,,1,1
+2021-03-19,33,WAP,Cardi B,42.0,1,2
+2021-03-26,25,WAP,Cardi B,33.0,1,3
+2021-04-02,19,WAP,Cardi B,25.0,1,4
+2021-04-09,13,WAP,Cardi B,19.0,1,5
+2021-04-16,7,WAP,Cardi B,13.0,1,6
+2021-04-23,3,WAP,Cardi B,7.0,1,7
+2021-04-30,3,WAP,Cardi B,3.0,1,8
+2021-05-07,5,WAP,Cardi B,3.0,1,9
+2021-05-14,8,WAP,Cardi B,5.0,1,10
+2021-05-21,9,WAP,Cardi B,8.0,1,11
+2021-05-28,16,WAP,Cardi B,9.0,1,12
+2021-06-04,22,WAP,Cardi B,16.0,1,13
+2021-06-11,27,WAP,Cardi B,22.0,1,14
+2021-06-18,29,WAP,Cardi B,27.0,1,15
+2021-06-25,34,WAP,Cardi B,29.0,1,16
+2021-07-02,43,WAP,Cardi B,34.0,1,17
+2021-07-09,48,WAP,Cardi B,43.0,1,18
+2021-07-16,52,WAP,Cardi B,48.0,1,19
+2021-07-23,59,WAP,Cardi B,52.0,1,20
+2021-07-30,70,WAP,Cardi B,59.0,1,21
+2021-08-06,76,WAP,Cardi B,70.0,1,22
+2021-08-13,82,WAP,Cardi B,76.0,1,23
+2021-08-20,93,WAP,Cardi B,82.0,1,24
+2020-01-17,41,Savage,Megan Thee Stallion,,1,1
+2020-01-24,32,Savage,Megan Thee Stallion,41.0,1,2
+2020-01-31,27,Savage,Megan Thee Stallion,32.0,1,3
+2020-02-07,19,Savage,Megan Thee Stallion,27.0,1,4
+2020-02-14,16,Savage,Megan Thee Stallion,19.0,1,5
+2020-02-21,9,Savage,Megan Thee Stallion,16.0,1,6
+2020-02-28,2,Savage,Megan Thee Stallion,9.0,1,7
+2020-03-06,3,Savage,Megan Thee Stallion,2.0,1,8
+2020-03-13,5,Savage,Megan Thee Stallion,3.0,1,9
+2020-03-20,9,Savage,Megan Thee Stallion,5.0,1,10
+2020-03-27,10,Savage,Megan Thee Stallion,9.0,1,11
+2020-04-03,17,Savage,Megan Thee Stallion,10.0,1,12
+2020-04-10,20,Savage,Megan Thee Stallion,17.0,1,13
+2020-04-17,27,Savage,Megan Thee Stallion,20.0,1,14
+2020-04-24,32,Savage,Megan Thee Stallion,27.0,1,15
+2020-05-01,34,Savage,Megan Thee Stallion,32.0,1,16
+2020-05-08,39,Savage,Megan Thee Stallion,34.0,1,17
+2020-05-15,46,Savage,Megan Thee Stallion,39.0,1,18
+2020-05-22,56,Savage,Megan Thee Stallion,46.0,1,19
+2020-05-29,60,Savage,Megan Thee Stallion,56.0,1,20
+2020-06-05,68,Savage,Megan Thee Stallion,60.0,1,21
+2020-06-12,76,Savage,Megan Thee Stallion,68.0,1,22
+2020-06-19,82,Savage,Megan Thee Stallion,76.0,1,23
+2020-06-26,90,Savage,Megan Thee Stallion,82.0,1,24
+2019-06-21,42,Life Is Good,Future,,2,1
+2019-06-28,35,Life Is Good,Future,42.0,2,2
+2019-07-05,24,Life Is Good,Future,35.0,2,3
+2019-07-12,16,Life Is Good,Future,24.0,2,4
+2019-07-19,10,Life Is Good,Future,16.0,2,5
+2019-07-26,1,Life Is Good,Future,10.0,2,6
+2019-08-02,4,Life Is Good,Future,1.0,2,7
+2019-08-09,6,Life Is Good,Future,4.0,2,8
+2019-08-16,8,Life Is Good,Future,6.0,2,9
+2019-08-23,17,Life Is Good,Future,8.0,2,10
+2019-08-30,19,Life Is Good,Future,17.0,2,11
+2019-09-06,28,Life Is Good,Future,19.0,2,12
+2019-09-13,33,Life Is Good,Future,28.0,2,13
+2019-09-20,38,Life Is Good,Future,33.0,2,14
+2019-09-27,48,Life Is Good,Future,38.0,2,15
+2019-10-04,57,Life Is Good,Future,48.0,2,16
+2019-10-11,64,Life Is Good,Future,57.0,2,17
+2019-10-18,70,Life Is Good,Future,64.0,2,18
+2019-10-25,83,Life Is Good,Future,70.0,2,19
+2019-11-01,91,Life Is Good,Future,83.0,2,20
+2019-05-03,42,The Box,Roddy Ricch,,1,1
+2019-05-10,37,The Box,Roddy Ricch,42.0,1,2
+2019-05-17,27,The Box,Roddy Ricch,37.0,1,3
+2019-05-24,24,The Box,Roddy Ricch,27.0,1,4
+2019-05-31,18,The Box,Roddy Ricch,24.0,1,5
+2019-06-07,14,The Box,Roddy Ricch,18.0,1,6
+2019-06-14,5,The Box,Roddy Ricch,14.0,1,7
+2019-06-21,1,The Box,Roddy Ricch,5.0,1,8
+2019-06-28,1,The Box,Roddy Ricch,1.0,1,9
+2019-07-05,3,The Box,Roddy Ricch,1.0,1,10
+2019-07-12,6,The Box,Roddy Ricch,3.0,1,11
+2019-07-19,7,The Box,Roddy Ricch,6.0,1,12
+2019-07-26,9,The Box,Roddy Ricch,7.0,1,13
+2019-08-02,14,The Box,Roddy Ricch,9.0,1,14
+2019-08-09,17,The Box,Roddy Ricch,14.0,1,15
+2019-08-16,19,The Box,Roddy Ricch,17.0,1,16
+2019-08-23,23,The Box,Roddy Ricch,19.0,1,17
+2019-08-30,30,The Box,Roddy Ricch,23.0,1,18
+2019-09-06,31,The Box,Roddy Ricch,30.0,1,19
+2019-09-13,39,The Box,Roddy Ricch,31.0,1,20
+2019-09-20,44,The Box,Roddy Ricch,39.0,1,21
+2019-09-27,50,The Box,Roddy Ricch,44.0,1,22
+2019-10-04,53,The Box,Roddy Ricch,50.0,1,23
+2019-10-11,58,The Box,Roddy Ricch,53.0,1,24
+2019-10-18,63,The Box,Roddy Ricch,58.0,1,25
+2019-10-25,71,The Box,Roddy Ricch,63.0,1,26
+2019-11-01,76,The Box,Roddy Ricch,71.0,1,27
+2019-11-08,82,The Box,Roddy Ricch,76.0,1,28
+2019-11-15,85,The Box,Roddy Ricch,82.0,1,29
+2019-11-22,95,The Box,Roddy Ricch,85.0,1,30
+2019-01-04,39,Heartless,The Weeknd,,1,1
+2019-01-11,36,Heartless,The Weeknd,39.0,1,2
+2019-01-18,25,Heartless,The Weeknd,36.0,1,3
+2019-01-25,20,Heartless,The Weeknd,25.0,1,4
+2019-02-01,14,Heartless,The Weeknd,20.0,1,5
+2019-02-08,7,Heartless,The Weeknd,14.0,1,6
+2019-02-15,2,Heartless,The Weeknd,7.0,1,7
+2019-02-22,1,Heartless,The Weeknd,2.0,1,8
+2019-03-01,4,Heartless,The Weeknd,1.0,1,9
+2019-03-08,8,Heartless,The Weeknd,4.0,1,10
+2019-03-15,10,Heartless,The Weeknd,8.0,1,11
+2019-03-22,15,Heartless,The Weeknd,10.0,1,12
+2019-03-29,18,Heartless,The Weeknd,15.0,1,13
+2019-04-05,27,Heartless,The Weeknd,18.0,1,14
+2019-04-12,29,Heartless,The Weeknd,27.0,1,15
+2019-04-19,37,Heartless,The Weeknd,29.0,1,16
+2019-04-26,40,Heartless,The Weeknd,37.0,1,17
+2019-05-03,49,Heartless,The Weeknd,40.0,1,18
+2019-05-10,53,Heartless,The Weeknd,49.0,1,19
+2019-05-17,62,Heartless,The Weeknd,53.0,1,20
+2019-05-24,68,Heartless,The Weeknd,62.0,1,21
+2019-05-31,74,Heartless,The Weeknd,68.0,1,22
+2019-06-07,83,Heartless,The Weeknd,74.0,1,23
+2019-06-14,89,Heartless,The Weeknd,83.0,1,24
+2020-08-28,41,Sicko Mode,Travis Scott,,1,1
+2020-09-04,36,Sicko Mode,Travis Scott,41.0,1,2
+2020-09-11,30,Sicko Mode,Travis Scott,36.0,1,3
+2020-09-18,28,Sicko Mode,Travis Scott,30.0,1,4
+2020-09-25,22,Sicko Mode,Travis Scott,28.0,1,5
+2020-10-02,17,Sicko Mode,Travis Scott,22.0,1,6
+2020-10-09,12,Sicko Mode,Travis Scott,17.0,1,7
+2020-10-16,4,Sicko Mode,Travis Scott,12.0,1,8
+2020-10-23,2,Sicko Mode,Travis Scott,4.0,1,9
+2020-10-30,2,Sicko Mode,Travis Scott,2.0,1,10
+2020-11-06,2,Sicko Mode,Travis Scott,2.0,1,11
+2020-11-13,5,Sicko Mode,Travis Scott,2.0,1,12
+2020-11-20,8,Sicko Mode,Travis Scott,5.0,1,13
+2020-11-27,12,Sicko Mode,Travis Scott,8.0,1,14
+2020-12-04,14,Sicko Mode,Travis Scott,12.0,1,15
+2020-12-11,14,Sicko Mode,Travis Scott,14.0,1,16
+2020-12-18,18,Sicko Mode,Travis Scott,14.0,1,17
+2020-12-25,21,Sicko Mode,Travis Scott,18.0,1,18
+2021-01-01,28,Sicko Mode,Travis Scott,21.0,1,19
+2021-01-08,30,Sicko Mode,Travis Scott,28.0,1,20
+2021-01-15,38,Sicko Mode,Travis Scott,30.0,1,21
+2021-01-22,41,Sicko Mode,Travis Scott,38.0,1,22
+2021-01-29,44,Sicko Mode,Travis Scott,41.0,1,23
+2021-02-05,48,Sicko Mode,Travis Scott,44.0,1,24
+2021-02-12,55,Sicko Mode,Travis Scott,48.0,1,25
+2021-02-19,61,Sicko Mode,Travis Scott,55.0,1,26
+2021-02-26,64,Sicko Mode,Travis Scott,61.0,1,27
+2021-03-05,69,Sicko Mode,Travis Scott,64.0,1,28
+2021-03-12,75,Sicko Mode,Travis Scott,69.0,1,29
+2021-03-19,83,Sicko Mode,Travis Scott,75.0,1,30
+2021-03-26,86,Sicko Mode,Travis Scott,83.0,1,31
+2021-04-02,91,Sicko Mode,Travis Scott,86.0,1,32
+2019-12-06,45,Shape of You,Ed Sheeran,,4,1
+2019-12-13,36,Shape of You,Ed Sheeran,45.0,4,2
+2019-12-20,32,Shape of You,Ed Sheeran,36.0,4,3
+2019-12-27,27,Shape of You,Ed Sheeran,32.0,4,4
+2020-01-03,21,Shape of You,Ed Sheeran,27.0,4,5
+2020-01-10,14,Shape of You,Ed Sheeran,21.0,4,6
+2020-01-17,8,Shape of You,Ed Sheeran,14.0,4,7
+2020-01-24,6,Shape of You,Ed Sheeran,8.0,4,8
+2020-01-31,3,Shape of You,Ed Sheeran,6.0,4,9
+2020-02-07,6,Shape of You,Ed Sheeran,3.0,4,10
+2020-02-14,7,Shape of You,Ed Sheeran,6.0,4,11
+2020-02-21,11,Shape of You,Ed Sheeran,7.0,4,12
+2020-02-28,12,Shape of You,Ed Sheeran,11.0,4,13
+2020-03-06,18,Shape of You,Ed Sheeran,12.0,4,14
+2020-03-13,19,Shape of You,Ed Sheeran,18.0,4,15
+2020-03-20,23,Shape of You,Ed Sheeran,19.0,4,16
+2020-03-27,27,Shape of You,Ed Sheeran,23.0,4,17
+2020-04-03,30,Shape of You,Ed Sheeran,27.0,4,18
+2020-04-10,35,Shape of You,Ed Sheeran,30.0,4,19
+2020-04-17,40,Shape of You,Ed Sheeran,35.0,4,20
+2020-04-24,46,Shape of You,Ed Sheeran,40.0,4,21
+2020-05-01,50,Shape of You,Ed Sheeran,46.0,4,22
+2020-05-08,56,Shape of You,Ed Sheeran,50.0,4,23
+2020-05-15,57,Shape of You,Ed Sheeran,56.0,4,24
+2020-05-22,67,Shape of You,Ed Sheeran,57.0,4,25
+2020-05-29,69,Shape of You,Ed Sheeran,67.0,4,26
+2020-06-05,77,Shape of You,Ed Sheeran,69.0,4,27
+2020-06-12,80,Shape of You,Ed Sheeran,77.0,4,28
+2020-06-19,85,Shape of You,Ed Sheeran,80.0,4,29
+2020-06-26,94,Shape of You,Ed Sheeran,85.0,4,30
+2019-11-29,85,WHOOPTY,CJ,,45,1
+2019-12-06,73,WHOOPTY,CJ,85.0,45,2
+2019-12-13,57,WHOOPTY,CJ,73.0,45,3
+2019-12-20,43,WHOOPTY,CJ,57.0,45,4
+2019-12-27,46,WHOOPTY,CJ,43.0,45,5
+2020-01-03,51,WHOOPTY,CJ,46.0,45,6
+2020-01-10,52,WHOOPTY,CJ,51.0,45,7
+2020-01-17,59,WHOOPTY,CJ,52.0,45,8
+2020-01-24,62,WHOOPTY,CJ,59.0,45,9
+2020-01-31,67,WHOOPTY,CJ,62.0,45,10
+2020-02-07,72,WHOOPTY,CJ,67.0,45,11
+2020-02-14,79,WHOOPTY,CJ,72.0,45,12
+2020-02-21,86,WHOOPTY,CJ,79.0,45,13
+2020-02-28,90,WHOOPTY,CJ,86.0,45,14
+2020-06-12,43,Leave The Door Open,Silk Sonic,,1,1
+2020-06-19,35,Leave The Door Open,Silk Sonic,43.0,1,2
+2020-06-26,30,Leave The Door Open,Silk Sonic,35.0,1,3
+2020-07-03,21,Leave The Door Open,Silk Sonic,30.0,1,4
+2020-07-10,20,Leave The Door Open,Silk Sonic,21.0,1,5
+2020-07-17,13,Leave The Door Open,Silk Sonic,20.0,1,6
+2020-07-24,8,Leave The Door Open,Silk Sonic,13.0,1,7
+2020-07-31,1,Leave The Door Open,Silk Sonic,8.0,1,8
+2020-08-07,1,Leave The Door Open,Silk Sonic,1.0,1,9
+2020-08-14,4,Leave The Door Open,Silk Sonic,1.0,1,10
+2020-08-21,3,Leave The Door Open,Silk Sonic,4.0,1,11
+2020-08-28,8,Leave The Door Open,Silk Sonic,3.0,1,12
+2020-09-04,9,Leave The Door Open,Silk Sonic,8.0,1,13
+2020-09-11,12,Leave The Door Open,Silk Sonic,9.0,1,14
+2020-09-18,16,Leave The Door Open,Silk Sonic,12.0,1,15
+2020-09-25,19,Leave The Door Open,Silk Sonic,16.0,1,16
+2020-10-02,27,Leave The Door Open,Silk Sonic,19.0,1,17
+2020-10-09,30,Leave The Door Open,Silk Sonic,27.0,1,18
+2020-10-16,32,Leave The Door Open,Silk Sonic,30.0,1,19
+2020-10-23,39,Leave The Door Open,Silk Sonic,32.0,1,20
+2020-10-30,44,Leave The Door Open,Silk Sonic,39.0,1,21
+2020-11-06,48,Leave The Door Open,Silk Sonic,44.0,1,22
+2020-11-13,53,Leave The Door Open,Silk Sonic,48.0,1,23
+2020-11-20,57,Leave The Door Open,Silk Sonic,53.0,1,24
+2020-11-27,63,Leave The Door Open,Silk Sonic,57.0,1,25
+2020-12-04,69,Leave The Door Open,Silk Sonic,63.0,1,26
+2020-12-11,75,Leave The Door Open,Silk Sonic,69.0,1,27
+2020-12-18,82,Leave The Door Open,Silk Sonic,75.0,1,28
+2020-12-25,86,Leave The Door Open,Silk Sonic,82.0,1,29
+2021-01-01,94,Leave The Door Open,Silk Sonic,86.0,1,30
+2019-04-12,65,Death Bed,Powfu,,23,1
+2019-04-19,56,Death Bed,Powfu,65.0,23,2
+2019-04-26,49,Death Bed,Powfu,56.0,23,3
+2019-05-03,37,Death Bed,Powfu,49.0,23,4
+2019-05-10,29,Death Bed,Powfu,37.0,23,5
+2019-05-17,25,Death Bed,Powfu,29.0,23,6
+2019-05-24,26,Death Bed,Powfu,25.0,23,7
+2019-05-31,27,Death Bed,Powfu,26.0,23,8
+2019-06-07,30,Death Bed,Powfu,27.0,23,9
+2019-06-14,30,Death Bed,Powfu,30.0,23,10
+2019-06-21,33,Death Bed,Powfu,30.0,23,11
+2019-06-28,37,Death Bed,Powfu,33.0,23,12
+2019-07-05,45,Death Bed,Powfu,37.0,23,13
+2019-07-12,47,Death Bed,Powfu,45.0,23,14
+2019-07-19,52,Death Bed,Powfu,47.0,23,15
+2019-07-26,59,Death Bed,Powfu,52.0,23,16
+2019-08-02,62,Death Bed,Powfu,59.0,23,17
+2019-08-09,68,Death Bed,Powfu,62.0,23,18
+2019-08-16,76,Death Bed,Powfu,68.0,23,19
+2019-08-23,79,Death Bed,Powfu,76.0,23,20
+2019-08-30,85,Death Bed,Powfu,79.0,23,21
+2019-09-06,94,Death Bed,Powfu,85.0,23,22
+2020-04-03,43,Roses,SAINt JHN,,4,1
+2020-04-10,37,Roses,SAINt JHN,43.0,4,2
+2020-04-17,30,Roses,SAINt JHN,37.0,4,3
+2020-04-24,26,Roses,SAINt JHN,30.0,4,4
+2020-05-01,19,Roses,SAINt JHN,26.0,4,5
+2020-05-08,9,Roses,SAINt JHN,19.0,4,6
+2020-05-15,2,Roses,SAINt JHN,9.0,4,7
+2020-05-22,6,Roses,SAINt JHN,2.0,4,8
+2020-05-29,5,Roses,SAINt JHN,6.0,4,9
+2020-06-05,9,Roses,SAINt JHN,5.0,4,10
+2020-06-12,13,Roses,SAINt JHN,9.0,4,11
+2020-06-19,16,Roses,SAINt JHN,13.0,4,12
+2020-06-26,23,Roses,SAINt JHN,16.0,4,13
+2020-07-03,25,Roses,SAINt JHN,23.0,4,14
+2020-07-10,34,Roses,SAINt JHN,25.0,4,15
+2020-07-17,37,Roses,SAINt JHN,34.0,4,16
+2020-07-24,45,Roses,SAINt JHN,37.0,4,17
+2020-07-31,49,Roses,SAINt JHN,45.0,4,18
+2020-08-07,55,Roses,SAINt JHN,49.0,4,19
+2020-08-14,63,Roses,SAINt JHN,55.0,4,20
+2020-08-21,67,Roses,SAINt JHN,63.0,4,21
+2020-08-28,78,Roses,SAINt JHN,67.0,4,22
+2020-09-04,82,Roses,SAINt JHN,78.0,4,23
+2020-09-11,94,Roses,SAINt JHN,82.0,4,24
+2019-08-02,43,In My Feelings,Drake,,1,1
+2019-08-09,32,In My Feelings,Drake,43.0,1,2
+2019-08-16,28,In My Feelings,Drake,32.0,1,3
+2019-08-23,19,In My Feelings,Drake,28.0,1,4
+2019-08-30,13,In My Feelings,Drake,19.0,1,5
+2019-09-06,9,In My Feelings,Drake,13.0,1,6
+2019-09-13,1,In My Feelings,Drake,9.0,1,7
+2019-09-20,4,In My Feelings,Drake,1.0,1,8
+2019-09-27,6,In My Feelings,Drake,4.0,1,9
+2019-10-04,7,In My Feelings,Drake,6.0,1,10
+2019-10-11,10,In My Feelings,Drake,7.0,1,11
+2019-10-18,14,In My Feelings,Drake,10.0,1,12
+2019-10-25,20,In My Feelings,Drake,14.0,1,13
+2019-11-01,26,In My Feelings,Drake,20.0,1,14
+2019-11-08,29,In My Feelings,Drake,26.0,1,15
+2019-11-15,34,In My Feelings,Drake,29.0,1,16
+2019-11-22,41,In My Feelings,Drake,34.0,1,17
+2019-11-29,47,In My Feelings,Drake,41.0,1,18
+2019-12-06,55,In My Feelings,Drake,47.0,1,19
+2019-12-13,60,In My Feelings,Drake,55.0,1,20
+2019-12-20,70,In My Feelings,Drake,60.0,1,21
+2019-12-27,74,In My Feelings,Drake,70.0,1,22
+2020-01-03,83,In My Feelings,Drake,74.0,1,23
+2020-01-10,93,In My Feelings,Drake,83.0,1,24
+2019-08-02,42,Nice for What,Drake,,1,1
+2019-08-09,35,Nice for What,Drake,42.0,1,2
+2019-08-16,27,Nice for What,Drake,35.0,1,3
+2019-08-23,18,Nice for What,Drake,27.0,1,4
+2019-08-30,11,Nice for What,Drake,18.0,1,5
+2019-09-06,1,Nice for What,Drake,11.0,1,6
+2019-09-13,1,Nice for What,Drake,1.0,1,7
+2019-09-20,6,Nice for What,Drake,1.0,1,8
+2019-09-27,8,Nice for What,Drake,6.0,1,9
+2019-10-04,11,Nice for What,Drake,8.0,1,10
+2019-10-11,15,Nice for What,Drake,11.0,1,11
+2019-10-18,23,Nice for What,Drake,15.0,1,12
+2019-10-25,27,Nice for What,Drake,23.0,1,13
+2019-11-01,34,Nice for What,Drake,27.0,1,14
+2019-11-08,40,Nice for What,Drake,34.0,1,15
+2019-11-15,44,Nice for What,Drake,40.0,1,16
+2019-11-22,54,Nice for What,Drake,44.0,1,17
+2019-11-29,58,Nice for What,Drake,54.0,1,18
+2019-12-06,67,Nice for What,Drake,58.0,1,19
+2019-12-13,72,Nice for What,Drake,67.0,1,20
+2019-12-20,85,Nice for What,Drake,72.0,1,21
+2019-12-27,93,Nice for What,Drake,85.0,1,22
+2019-11-22,40,Psycho,Post Malone,,1,1
+2019-11-29,34,Psycho,Post Malone,40.0,1,2
+2019-12-06,28,Psycho,Post Malone,34.0,1,3
+2019-12-13,21,Psycho,Post Malone,28.0,1,4
+2019-12-20,16,Psycho,Post Malone,21.0,1,5
+2019-12-27,8,Psycho,Post Malone,16.0,1,6
+2020-01-03,1,Psycho,Post Malone,8.0,1,7
+2020-01-10,1,Psycho,Post Malone,1.0,1,8
+2020-01-17,3,Psycho,Post Malone,1.0,1,9
+2020-01-24,7,Psycho,Post Malone,3.0,1,10
+2020-01-31,11,Psycho,Post Malone,7.0,1,11
+2020-02-07,13,Psycho,Post Malone,11.0,1,12
+2020-02-14,22,Psycho,Post Malone,13.0,1,13
+2020-02-21,24,Psycho,Post Malone,22.0,1,14
+2020-02-28,30,Psycho,Post Malone,24.0,1,15
+2020-03-06,37,Psycho,Post Malone,30.0,1,16
+2020-03-13,41,Psycho,Post Malone,37.0,1,17
+2020-03-20,47,Psycho,Post Malone,41.0,1,18
+2020-03-27,54,Psycho,Post Malone,47.0,1,19
+2020-04-03,59,Psycho,Post Malone,54.0,1,20
+2020-04-10,68,Psycho,Post Malone,59.0,1,21
+2020-04-17,76,Psycho,Post Malone,68.0,1,22
+2020-04-24,84,Psycho,Post Malone,76.0,1,23
+2020-05-01,89,Psycho,Post Malone,84.0,1,24
+2020-05-15,39,"Thank U, Next",Ariana Grande,,1,1
+2020-05-22,33,"Thank U, Next",Ariana Grande,39.0,1,2
+2020-05-29,26,"Thank U, Next",Ariana Grande,33.0,1,3
+2020-06-05,17,"Thank U, Next",Ariana Grande,26.0,1,4
+2020-06-12,9,"Thank U, Next",Ariana Grande,17.0,1,5
+2020-06-19,1,"Thank U, Next",Ariana Grande,9.0,1,6
+2020-06-26,1,"Thank U, Next",Ariana Grande,1.0,1,7
+2020-07-03,5,"Thank U, Next",Ariana Grande,1.0,1,8
+2020-07-10,10,"Thank U, Next",Ariana Grande,5.0,1,9
+2020-07-17,11,"Thank U, Next",Ariana Grande,10.0,1,10
+2020-07-24,18,"Thank U, Next",Ariana Grande,11.0,1,11
+2020-07-31,19,"Thank U, Next",Ariana Grande,18.0,1,12
+2020-08-07,26,"Thank U, Next",Ariana Grande,19.0,1,13
+2020-08-14,31,"Thank U, Next",Ariana Grande,26.0,1,14
+2020-08-21,40,"Thank U, Next",Ariana Grande,31.0,1,15
+2020-08-28,47,"Thank U, Next",Ariana Grande,40.0,1,16
+2020-09-04,51,"Thank U, Next",Ariana Grande,47.0,1,17
+2020-09-11,58,"Thank U, Next",Ariana Grande,51.0,1,18
+2020-09-18,68,"Thank U, Next",Ariana Grande,58.0,1,19
+2020-09-25,75,"Thank U, Next",Ariana Grande,68.0,1,20
+2020-10-02,85,"Thank U, Next",Ariana Grande,75.0,1,21
+2020-10-09,89,"Thank U, Next",Ariana Grande,85.0,1,22
+2021-03-12,46,Bad Guy,Billie Eilish,,8,1
+2021-03-19,42,Bad Guy,Billie Eilish,46.0,8,2
+2021-03-26,35,Bad Guy,Billie Eilish,42.0,8,3
+2021-04-02,32,Bad Guy,Billie Eilish,35.0,8,4
+2021-04-09,24,Bad Guy,Billie Eilish,32.0,8,5
+2021-04-16,21,Bad Guy,Billie Eilish,24.0,8,6
+2021-04-23,15,Bad Guy,Billie Eilish,21.0,8,7
+2021-04-30,10,Bad Guy,Billie Eilish,15.0,8,8
+2021-05-07,7,Bad Guy,Billie Eilish,10.0,8,9
+2021-05-14,11,Bad Guy,Billie Eilish,7.0,8,10
+2021-05-21,11,Bad Guy,Billie Eilish,11.0,8,11
+2021-05-28,16,Bad Guy,Billie Eilish,11.0,8,12
+2021-06-04,17,Bad Guy,Billie Eilish,16.0,8,13
+2021-06-11,18,Bad Guy,Billie Eilish,17.0,8,14
+2021-06-18,25,Bad Guy,Billie Eilish,18.0,8,15
+2021-06-25,26,Bad Guy,Billie Eilish,25.0,8,16
+2021-07-02,31,Bad Guy,Billie Eilish,26.0,8,17
+2021-07-09,36,Bad Guy,Billie Eilish,31.0,8,18
+2021-07-16,38,Bad Guy,Billie Eilish,36.0,8,19
+2021-07-23,44,Bad Guy,Billie Eilish,38.0,8,20
+2021-07-30,46,Bad Guy,Billie Eilish,44.0,8,21
+2021-08-06,51,Bad Guy,Billie Eilish,46.0,8,22
+2021-08-13,55,Bad Guy,Billie Eilish,51.0,8,23
+2021-08-20,60,Bad Guy,Billie Eilish,55.0,8,24
+2021-08-27,66,Bad Guy,Billie Eilish,60.0,8,25
+2021-09-03,69,Bad Guy,Billie Eilish,66.0,8,26
+2021-09-10,77,Bad Guy,Billie Eilish,69.0,8,27
+2021-09-17,80,Bad Guy,Billie Eilish,77.0,8,28
+2021-09-24,90,Bad Guy,Billie Eilish,80.0,8,29
+2021-10-01,96,Bad Guy,Billie Eilish,90.0,8,30
+2020-04-10,42,Meant to Be,Bebe Rexha,,2,1
+2020-04-17,40,Meant to Be,Bebe Rexha,42.0,2,2
+2020-04-24,36,Meant to Be,Bebe Rexha,40.0,2,3
+2020-05-01,31,Meant to Be,Bebe Rexha,36.0,2,4
+2020-05-08,27,Meant to Be,Bebe Rexha,31.0,2,5
+2020-05-15,23,Meant to Be,Bebe Rexha,27.0,2,6
+2020-05-22,24,Meant to Be,Bebe Rexha,23.0,2,7
+2020-05-29,16,Meant to Be,Bebe Rexha,24.0,2,8
+2020-06-05,14,Meant to Be,Bebe Rexha,16.0,2,9
+2020-06-12,11,Meant to Be,Bebe Rexha,14.0,2,10
+2020-06-19,10,Meant to Be,Bebe Rexha,11.0,2,11
+2020-06-26,6,Meant to Be,Bebe Rexha,10.0,2,12
+2020-07-03,3,Meant to Be,Bebe Rexha,6.0,2,13
+2020-07-10,4,Meant to Be,Bebe Rexha,3.0,2,14
+2020-07-17,5,Meant to Be,Bebe Rexha,4.0,2,15
+2020-07-24,2,Meant to Be,Bebe Rexha,5.0,2,16
+2020-07-31,7,Meant to Be,Bebe Rexha,2.0,2,17
+2020-08-07,8,Meant to Be,Bebe Rexha,7.0,2,18
+2020-08-14,10,Meant to Be,Bebe Rexha,8.0,2,19
+2020-08-21,8,Meant to Be,Bebe Rexha,10.0,2,20
+2020-08-28,10,Meant to Be,Bebe Rexha,8.0,2,21
+2020-09-04,12,Meant to Be,Bebe Rexha,10.0,2,22
+2020-09-11,14,Meant to Be,Bebe Rexha,12.0,2,23
+2020-09-18,18,Meant to Be,Bebe Rexha,14.0,2,24
+2020-09-25,22,Meant to Be,Bebe Rexha,18.0,2,25
+2020-10-02,22,Meant to Be,Bebe Rexha,22.0,2,26
+2020-10-09,27,Meant to Be,Bebe Rexha,22.0,2,27
+2020-10-16,28,Meant to Be,Bebe Rexha,27.0,2,28
+2020-10-23,29,Meant to Be,Bebe Rexha,28.0,2,29
+2020-10-30,33,Meant to Be,Bebe Rexha,29.0,2,30
+2020-11-06,37,Meant to Be,Bebe Rexha,33.0,2,31
+2020-11-13,40,Meant to Be,Bebe Rexha,37.0,2,32
+2020-11-20,44,Meant to Be,Bebe Rexha,40.0,2,33
+2020-11-27,47,Meant to Be,Bebe Rexha,44.0,2,34
+2020-12-04,47,Meant to Be,Bebe Rexha,47.0,2,35
+2020-12-11,51,Meant to Be,Bebe Rexha,47.0,2,36
+2020-12-18,56,Meant to Be,Bebe Rexha,51.0,2,37
+2020-12-25,56,Meant to Be,Bebe Rexha,56.0,2,38
+2021-01-01,62,Meant to Be,Bebe Rexha,56.0,2,39
+2021-01-08,64,Meant to Be,Bebe Rexha,62.0,2,40
+2021-01-15,68,Meant to Be,Bebe Rexha,64.0,2,41
+2021-01-22,70,Meant to Be,Bebe Rexha,68.0,2,42
+2021-01-29,74,Meant to Be,Bebe Rexha,70.0,2,43
+2021-02-05,82,Meant to Be,Bebe Rexha,74.0,2,44
+2021-02-12,84,Meant to Be,Bebe Rexha,82.0,2,45
+2021-02-19,86,Meant to Be,Bebe Rexha,84.0,2,46
+2021-02-26,90,Meant to Be,Bebe Rexha,86.0,2,47
+2021-03-05,94,Meant to Be,Bebe Rexha,90.0,2,48
+2020-10-09,47,Robbery,Juice WRLD,,6,1
+2020-10-16,36,Robbery,Juice WRLD,47.0,6,2
+2020-10-23,32,Robbery,Juice WRLD,36.0,6,3
+2020-10-30,22,Robbery,Juice WRLD,32.0,6,4
+2020-11-06,16,Robbery,Juice WRLD,22.0,6,5
+2020-11-13,5,Robbery,Juice WRLD,16.0,6,6
+2020-11-20,9,Robbery,Juice WRLD,5.0,6,7
+2020-11-27,9,Robbery,Juice WRLD,9.0,6,8
+2020-12-04,13,Robbery,Juice WRLD,9.0,6,9
+2020-12-11,17,Robbery,Juice WRLD,13.0,6,10
+2020-12-18,23,Robbery,Juice WRLD,17.0,6,11
+2020-12-25,28,Robbery,Juice WRLD,23.0,6,12
+2021-01-01,36,Robbery,Juice WRLD,28.0,6,13
+2021-01-08,44,Robbery,Juice WRLD,36.0,6,14
+2021-01-15,50,Robbery,Juice WRLD,44.0,6,15
+2021-01-22,58,Robbery,Juice WRLD,50.0,6,16
+2021-01-29,63,Robbery,Juice WRLD,58.0,6,17
+2021-02-05,71,Robbery,Juice WRLD,63.0,6,18
+2021-02-12,79,Robbery,Juice WRLD,71.0,6,19
+2021-02-19,90,Robbery,Juice WRLD,79.0,6,20
+2019-10-11,39,Savage Love,Jawsh 685,,1,1
+2019-10-18,36,Savage Love,Jawsh 685,39.0,1,2
+2019-10-25,28,Savage Love,Jawsh 685,36.0,1,3
+2019-11-01,23,Savage Love,Jawsh 685,28.0,1,4
+2019-11-08,12,Savage Love,Jawsh 685,23.0,1,5
+2019-11-15,7,Savage Love,Jawsh 685,12.0,1,6
+2019-11-22,1,Savage Love,Jawsh 685,7.0,1,7
+2019-11-29,3,Savage Love,Jawsh 685,1.0,1,8
+2019-12-06,6,Savage Love,Jawsh 685,3.0,1,9
+2019-12-13,5,Savage Love,Jawsh 685,6.0,1,10
+2019-12-20,11,Savage Love,Jawsh 685,5.0,1,11
+2019-12-27,11,Savage Love,Jawsh 685,11.0,1,12
+2020-01-03,16,Savage Love,Jawsh 685,11.0,1,13
+2020-01-10,21,Savage Love,Jawsh 685,16.0,1,14
+2020-01-17,27,Savage Love,Jawsh 685,21.0,1,15
+2020-01-24,31,Savage Love,Jawsh 685,27.0,1,16
+2020-01-31,36,Savage Love,Jawsh 685,31.0,1,17
+2020-02-07,39,Savage Love,Jawsh 685,36.0,1,18
+2020-02-14,47,Savage Love,Jawsh 685,39.0,1,19
+2020-02-21,50,Savage Love,Jawsh 685,47.0,1,20
+2020-02-28,57,Savage Love,Jawsh 685,50.0,1,21
+2020-03-06,65,Savage Love,Jawsh 685,57.0,1,22
+2020-03-13,69,Savage Love,Jawsh 685,65.0,1,23
+2020-03-20,77,Savage Love,Jawsh 685,69.0,1,24
+2020-03-27,85,Savage Love,Jawsh 685,77.0,1,25
+2020-04-03,93,Savage Love,Jawsh 685,85.0,1,26
+2019-01-11,41,Dynamite,BTS,,1,1
+2019-01-18,35,Dynamite,BTS,41.0,1,2
+2019-01-25,25,Dynamite,BTS,35.0,1,3
+2019-02-01,19,Dynamite,BTS,25.0,1,4
+2019-02-08,8,Dynamite,BTS,19.0,1,5
+2019-02-15,1,Dynamite,BTS,8.0,1,6
+2019-02-22,1,Dynamite,BTS,1.0,1,7
+2019-03-01,3,Dynamite,BTS,1.0,1,8
+2019-03-08,6,Dynamite,BTS,3.0,1,9
+2019-03-15,11,Dynamite,BTS,6.0,1,10
+2019-03-22,15,Dynamite,BTS,11.0,1,11
+2019-03-29,21,Dynamite,BTS,15.0,1,12
+2019-04-05,27,Dynamite,BTS,21.0,1,13
+2019-04-12,33,Dynamite,BTS,27.0,1,14
+2019-04-19,37,Dynamite,BTS,33.0,1,15
+2019-04-26,44,Dynamite,BTS,37.0,1,16
+2019-05-03,50,Dynamite,BTS,44.0,1,17
+2019-05-10,61,Dynamite,BTS,50.0,1,18
+2019-05-17,66,Dynamite,BTS,61.0,1,19
+2019-05-24,72,Dynamite,BTS,66.0,1,20
+2019-05-31,84,Dynamite,BTS,72.0,1,21
+2019-06-07,92,Dynamite,BTS,84.0,1,22
+2019-08-23,41,What's Poppin,Jack Harlow,,2,1
+2019-08-30,36,What's Poppin,Jack Harlow,41.0,2,2
+2019-09-06,27,What's Poppin,Jack Harlow,36.0,2,3
+2019-09-13,19,What's Poppin,Jack Harlow,27.0,2,4
+2019-09-20,12,What's Poppin,Jack Harlow,19.0,2,5
+2019-09-27,1,What's Poppin,Jack Harlow,12.0,2,6
+2019-10-04,4,What's Poppin,Jack Harlow,1.0,2,7
+2019-10-11,5,What's Poppin,Jack Harlow,4.0,2,8
+2019-10-18,10,What's Poppin,Jack Harlow,5.0,2,9
+2019-10-25,11,What's Poppin,Jack Harlow,10.0,2,10
+2019-11-01,15,What's Poppin,Jack Harlow,11.0,2,11
+2019-11-08,21,What's Poppin,Jack Harlow,15.0,2,12
+2019-11-15,27,What's Poppin,Jack Harlow,21.0,2,13
+2019-11-22,31,What's Poppin,Jack Harlow,27.0,2,14
+2019-11-29,41,What's Poppin,Jack Harlow,31.0,2,15
+2019-12-06,46,What's Poppin,Jack Harlow,41.0,2,16
+2019-12-13,53,What's Poppin,Jack Harlow,46.0,2,17
+2019-12-20,62,What's Poppin,Jack Harlow,53.0,2,18
+2019-12-27,68,What's Poppin,Jack Harlow,62.0,2,19
+2020-01-03,77,What's Poppin,Jack Harlow,68.0,2,20
+2020-01-10,85,What's Poppin,Jack Harlow,77.0,2,21
+2020-01-17,92,What's Poppin,Jack Harlow,85.0,2,22
+2020-10-16,42,Laugh Now Cry Later,Drake,,1,1
+2020-10-23,34,Laugh Now Cry Later,Drake,42.0,1,2
+2020-10-30,26,Laugh Now Cry Later,Drake,34.0,1,3
+2020-11-06,18,Laugh Now Cry Later,Drake,26.0,1,4
+2020-11-13,11,Laugh Now Cry Later,Drake,18.0,1,5
+2020-11-20,1,Laugh Now Cry Later,Drake,11.0,1,6
+2020-11-27,1,Laugh Now Cry Later,Drake,1.0,1,7
+2020-12-04,3,Laugh Now Cry Later,Drake,1.0,1,8
+2020-12-11,8,Laugh Now Cry Later,Drake,3.0,1,9
+2020-12-18,13,Laugh Now Cry Later,Drake,8.0,1,10
+2020-12-25,22,Laugh Now Cry Later,Drake,13.0,1,11
+2021-01-01,27,Laugh Now Cry Later,Drake,22.0,1,12
+2021-01-08,33,Laugh Now Cry Later,Drake,27.0,1,13
+2021-01-15,41,Laugh Now Cry Later,Drake,33.0,1,14
+2021-01-22,46,Laugh Now Cry Later,Drake,41.0,1,15
+2021-01-29,56,Laugh Now Cry Later,Drake,46.0,1,16
+2021-02-05,61,Laugh Now Cry Later,Drake,56.0,1,17
+2021-02-12,72,Laugh Now Cry Later,Drake,61.0,1,18
+2021-02-19,80,Laugh Now Cry Later,Drake,72.0,1,19
+2021-02-26,88,Laugh Now Cry Later,Drake,80.0,1,20
+2020-02-07,41,Better Now,Post Malone,,3,1
+2020-02-14,39,Better Now,Post Malone,41.0,3,2
+2020-02-21,30,Better Now,Post Malone,39.0,3,3
+2020-02-28,26,Better Now,Post Malone,30.0,3,4
+2020-03-06,20,Better Now,Post Malone,26.0,3,5
+2020-03-13,12,Better Now,Post Malone,20.0,3,6
+2020-03-20,8,Better Now,Post Malone,12.0,3,7
+2020-03-27,2,Better Now,Post Malone,8.0,3,8
+2020-04-03,2,Better Now,Post Malone,2.0,3,9
+2020-04-10,5,Better Now,Post Malone,2.0,3,10
+2020-04-17,8,Better Now,Post Malone,5.0,3,11
+2020-04-24,9,Better Now,Post Malone,8.0,3,12
+2020-05-01,12,Better Now,Post Malone,9.0,3,13
+2020-05-08,13,Better Now,Post Malone,12.0,3,14
+2020-05-15,19,Better Now,Post Malone,13.0,3,15
+2020-05-22,22,Better Now,Post Malone,19.0,3,16
+2020-05-29,28,Better Now,Post Malone,22.0,3,17
+2020-06-05,29,Better Now,Post Malone,28.0,3,18
+2020-06-12,36,Better Now,Post Malone,29.0,3,19
+2020-06-19,40,Better Now,Post Malone,36.0,3,20
+2020-06-26,46,Better Now,Post Malone,40.0,3,21
+2020-07-03,50,Better Now,Post Malone,46.0,3,22
+2020-07-10,54,Better Now,Post Malone,50.0,3,23
+2020-07-17,61,Better Now,Post Malone,54.0,3,24
+2020-07-24,62,Better Now,Post Malone,61.0,3,25
+2020-07-31,69,Better Now,Post Malone,62.0,3,26
+2020-08-07,74,Better Now,Post Malone,69.0,3,27
+2020-08-14,80,Better Now,Post Malone,74.0,3,28
+2020-08-21,87,Better Now,Post Malone,80.0,3,29
+2020-08-28,91,Better Now,Post Malone,87.0,3,30
+2019-09-13,44,Happier,Marshmello,,2,1
+2019-09-20,37,Happier,Marshmello,44.0,2,2
+2019-09-27,27,Happier,Marshmello,37.0,2,3
+2019-10-04,20,Happier,Marshmello,27.0,2,4
+2019-10-11,13,Happier,Marshmello,20.0,2,5
+2019-10-18,6,Happier,Marshmello,13.0,2,6
+2019-10-25,3,Happier,Marshmello,6.0,2,7
+2019-11-01,4,Happier,Marshmello,3.0,2,8
+2019-11-08,4,Happier,Marshmello,4.0,2,9
+2019-11-15,5,Happier,Marshmello,4.0,2,10
+2019-11-22,8,Happier,Marshmello,5.0,2,11
+2019-11-29,16,Happier,Marshmello,8.0,2,12
+2019-12-06,20,Happier,Marshmello,16.0,2,13
+2019-12-13,21,Happier,Marshmello,20.0,2,14
+2019-12-20,24,Happier,Marshmello,21.0,2,15
+2019-12-27,30,Happier,Marshmello,24.0,2,16
+2020-01-03,38,Happier,Marshmello,30.0,2,17
+2020-01-10,43,Happier,Marshmello,38.0,2,18
+2020-01-17,48,Happier,Marshmello,43.0,2,19
+2020-01-24,52,Happier,Marshmello,48.0,2,20
+2020-01-31,58,Happier,Marshmello,52.0,2,21
+2020-02-07,63,Happier,Marshmello,58.0,2,22
+2020-02-14,70,Happier,Marshmello,63.0,2,23
+2020-02-21,79,Happier,Marshmello,70.0,2,24
+2020-02-28,85,Happier,Marshmello,79.0,2,25
+2020-03-06,92,Happier,Marshmello,85.0,2,26
+2020-01-10,47,XO Tour Llif3,Lil Uzi Vert,,7,1
+2020-01-17,38,XO Tour Llif3,Lil Uzi Vert,47.0,7,2
+2020-01-24,30,XO Tour Llif3,Lil Uzi Vert,38.0,7,3
+2020-01-31,25,XO Tour Llif3,Lil Uzi Vert,30.0,7,4
+2020-02-07,14,XO Tour Llif3,Lil Uzi Vert,25.0,7,5
+2020-02-14,6,XO Tour Llif3,Lil Uzi Vert,14.0,7,6
+2020-02-21,7,XO Tour Llif3,Lil Uzi Vert,6.0,7,7
+2020-02-28,12,XO Tour Llif3,Lil Uzi Vert,7.0,7,8
+2020-03-06,14,XO Tour Llif3,Lil Uzi Vert,12.0,7,9
+2020-03-13,17,XO Tour Llif3,Lil Uzi Vert,14.0,7,10
+2020-03-20,22,XO Tour Llif3,Lil Uzi Vert,17.0,7,11
+2020-03-27,32,XO Tour Llif3,Lil Uzi Vert,22.0,7,12
+2020-04-03,37,XO Tour Llif3,Lil Uzi Vert,32.0,7,13
+2020-04-10,41,XO Tour Llif3,Lil Uzi Vert,37.0,7,14
+2020-04-17,51,XO Tour Llif3,Lil Uzi Vert,41.0,7,15
+2020-04-24,58,XO Tour Llif3,Lil Uzi Vert,51.0,7,16
+2020-05-01,67,XO Tour Llif3,Lil Uzi Vert,58.0,7,17
+2020-05-08,74,XO Tour Llif3,Lil Uzi Vert,67.0,7,18
+2020-05-15,81,XO Tour Llif3,Lil Uzi Vert,74.0,7,19
+2020-05-22,91,XO Tour Llif3,Lil Uzi Vert,81.0,7,20
+2019-03-08,43,Bodak Yellow,Cardi B,,1,1
+2019-03-15,36,Bodak Yellow,Cardi B,43.0,1,2
+2019-03-22,29,Bodak Yellow,Cardi B,36.0,1,3
+2019-03-29,19,Bodak Yellow,Cardi B,29.0,1,4
+2019-04-05,13,Bodak Yellow,Cardi B,19.0,1,5
+2019-04-12,5,Bodak Yellow,Cardi B,13.0,1,6
+2019-04-19,1,Bodak Yellow,Cardi B,5.0,1,7
+2019-04-26,1,Bodak Yellow,Cardi B,1.0,1,8
+2019-05-03,5,Bodak Yellow,Cardi B,1.0,1,9
+2019-05-10,9,Bodak Yellow,Cardi B,5.0,1,10
+2019-05-17,11,Bodak Yellow,Cardi B,9.0,1,11
+2019-05-24,14,Bodak Yellow,Cardi B,11.0,1,12
+2019-05-31,18,Bodak Yellow,Cardi B,14.0,1,13
+2019-06-07,27,Bodak Yellow,Cardi B,18.0,1,14
+2019-06-14,28,Bodak Yellow,Cardi B,27.0,1,15
+2019-06-21,35,Bodak Yellow,Cardi B,28.0,1,16
+2019-06-28,40,Bodak Yellow,Cardi B,35.0,1,17
+2019-07-05,48,Bodak Yellow,Cardi B,40.0,1,18
+2019-07-12,55,Bodak Yellow,Cardi B,48.0,1,19
+2019-07-19,59,Bodak Yellow,Cardi B,55.0,1,20
+2019-07-26,68,Bodak Yellow,Cardi B,59.0,1,21
+2019-08-02,78,Bodak Yellow,Cardi B,68.0,1,22
+2019-08-09,84,Bodak Yellow,Cardi B,78.0,1,23
+2019-08-16,91,Bodak Yellow,Cardi B,84.0,1,24
+2020-04-24,39,Peaches,Justin Bieber,,1,1
+2020-05-01,32,Peaches,Justin Bieber,39.0,1,2
+2020-05-08,27,Peaches,Justin Bieber,32.0,1,3
+2020-05-15,15,Peaches,Justin Bieber,27.0,1,4
+2020-05-22,10,Peaches,Justin Bieber,15.0,1,5
+2020-05-29,2,Peaches,Justin Bieber,10.0,1,6
+2020-06-05,1,Peaches,Justin Bieber,2.0,1,7
+2020-06-12,3,Peaches,Justin Bieber,1.0,1,8
+2020-06-19,10,Peaches,Justin Bieber,3.0,1,9
+2020-06-26,14,Peaches,Justin Bieber,10.0,1,10
+2020-07-03,15,Peaches,Justin Bieber,14.0,1,11
+2020-07-10,20,Peaches,Justin Bieber,15.0,1,12
+2020-07-17,28,Peaches,Justin Bieber,20.0,1,13
+2020-07-24,31,Peaches,Justin Bieber,28.0,1,14
+2020-07-31,39,Peaches,Justin Bieber,31.0,1,15
+2020-08-07,43,Peaches,Justin Bieber,39.0,1,16
+2020-08-14,51,Peaches,Justin Bieber,43.0,1,17
+2020-08-21,61,Peaches,Justin Bieber,51.0,1,18
+2020-08-28,67,Peaches,Justin Bieber,61.0,1,19
+2020-09-04,76,Peaches,Justin Bieber,67.0,1,20
+2020-09-11,83,Peaches,Justin Bieber,76.0,1,21
+2020-09-18,90,Peaches,Justin Bieber,83.0,1,22
+2020-02-28,50,Going Bad,Meek Mill,,12,1
+2020-03-06,44,Going Bad,Meek Mill,50.0,12,2
+2020-03-13,32,Going Bad,Meek Mill,44.0,12,3
+2020-03-20,23,Going Bad,Meek Mill,32.0,12,4
+2020-03-27,11,Going Bad,Meek Mill,23.0,12,5
+2020-04-03,12,Going Bad,Meek Mill,11.0,12,6
+2020-04-10,16,Going Bad,Meek Mill,12.0,12,7
+2020-04-17,24,Going Bad,Meek Mill,16.0,12,8
+2020-04-24,26,Going Bad,Meek Mill,24.0,12,9
+2020-05-01,36,Going Bad,Meek Mill,26.0,12,10
+2020-05-08,42,Going Bad,Meek Mill,36.0,12,11
+2020-05-15,51,Going Bad,Meek Mill,42.0,12,12
+2020-05-22,58,Going Bad,Meek Mill,51.0,12,13
+2020-05-29,68,Going Bad,Meek Mill,58.0,12,14
+2020-06-05,77,Going Bad,Meek Mill,68.0,12,15
+2020-06-12,91,Going Bad,Meek Mill,77.0,12,16
+2019-08-23,42,Highest in the Room,Travis Scott,,1,1
+2019-08-30,34,Highest in the Room,Travis Scott,42.0,1,2
+2019-09-06,26,Highest in the Room,Travis Scott,34.0,1,3
+2019-09-13,19,Highest in the Room,Travis Scott,26.0,1,4
+2019-09-20,9,Highest in the Room,Travis Scott,19.0,1,5
+2019-09-27,1,Highest in the Room,Travis Scott,9.0,1,6
+2019-10-04,2,Highest in the Room,Travis Scott,1.0,1,7
+2019-10-11,7,Highest in the Room,Travis Scott,2.0,1,8
+2019-10-18,10,Highest in the Room,Travis Scott,7.0,1,9
+2019-10-25,13,Highest in the Room,Travis Scott,10.0,1,10
+2019-11-01,18,Highest in the Room,Travis Scott,13.0,1,11
+2019-11-08,24,Highest in the Room,Travis Scott,18.0,1,12
+2019-11-15,32,Highest in the Room,Travis Scott,24.0,1,13
+2019-11-22,40,Highest in the Room,Travis Scott,32.0,1,14
+2019-11-29,45,Highest in the Room,Travis Scott,40.0,1,15
+2019-12-06,54,Highest in the Room,Travis Scott,45.0,1,16
+2019-12-13,65,Highest in the Room,Travis Scott,54.0,1,17
+2019-12-20,71,Highest in the Room,Travis Scott,65.0,1,18
+2019-12-27,80,Highest in the Room,Travis Scott,71.0,1,19
+2020-01-03,90,Highest in the Room,Travis Scott,80.0,1,20
+2019-03-08,40,Tootsie Slide,Drake,,1,1
+2019-03-15,33,Tootsie Slide,Drake,40.0,1,2
+2019-03-22,25,Tootsie Slide,Drake,33.0,1,3
+2019-03-29,16,Tootsie Slide,Drake,25.0,1,4
+2019-04-05,8,Tootsie Slide,Drake,16.0,1,5
+2019-04-12,3,Tootsie Slide,Drake,8.0,1,6
+2019-04-19,3,Tootsie Slide,Drake,3.0,1,7
+2019-04-26,3,Tootsie Slide,Drake,3.0,1,8
+2019-05-03,7,Tootsie Slide,Drake,3.0,1,9
+2019-05-10,14,Tootsie Slide,Drake,7.0,1,10
+2019-05-17,22,Tootsie Slide,Drake,14.0,1,11
+2019-05-24,26,Tootsie Slide,Drake,22.0,1,12
+2019-05-31,30,Tootsie Slide,Drake,26.0,1,13
+2019-06-07,38,Tootsie Slide,Drake,30.0,1,14
+2019-06-14,48,Tootsie Slide,Drake,38.0,1,15
+2019-06-21,56,Tootsie Slide,Drake,48.0,1,16
+2019-06-28,62,Tootsie Slide,Drake,56.0,1,17
+2019-07-05,72,Tootsie Slide,Drake,62.0,1,18
+2019-07-12,82,Tootsie Slide,Drake,72.0,1,19
+2019-07-19,92,Tootsie Slide,Drake,82.0,1,20
+2020-09-04,39,Rain On Me,Lady Gaga,,1,1
+2020-09-11,32,Rain On Me,Lady Gaga,39.0,1,2
+2020-09-18,27,Rain On Me,Lady Gaga,32.0,1,3
+2020-09-25,19,Rain On Me,Lady Gaga,27.0,1,4
+2020-10-02,10,Rain On Me,Lady Gaga,19.0,1,5
+2020-10-09,1,Rain On Me,Lady Gaga,10.0,1,6
+2020-10-16,2,Rain On Me,Lady Gaga,1.0,1,7
+2020-10-23,3,Rain On Me,Lady Gaga,2.0,1,8
+2020-10-30,9,Rain On Me,Lady Gaga,3.0,1,9
+2020-11-06,13,Rain On Me,Lady Gaga,9.0,1,10
+2020-11-13,19,Rain On Me,Lady Gaga,13.0,1,11
+2020-11-20,28,Rain On Me,Lady Gaga,19.0,1,12
+2020-11-27,31,Rain On Me,Lady Gaga,28.0,1,13
+2020-12-04,41,Rain On Me,Lady Gaga,31.0,1,14
+2020-12-11,45,Rain On Me,Lady Gaga,41.0,1,15
+2020-12-18,53,Rain On Me,Lady Gaga,45.0,1,16
+2020-12-25,61,Rain On Me,Lady Gaga,53.0,1,17
+2021-01-01,69,Rain On Me,Lady Gaga,61.0,1,18
+2021-01-08,79,Rain On Me,Lady Gaga,69.0,1,19
+2021-01-15,88,Rain On Me,Lady Gaga,79.0,1,20
+2020-08-14,42,Heartless,Juice WRLD,,3,1
+2020-08-21,34,Heartless,Juice WRLD,42.0,3,2
+2020-08-28,26,Heartless,Juice WRLD,34.0,3,3
+2020-09-04,19,Heartless,Juice WRLD,26.0,3,4
+2020-09-11,9,Heartless,Juice WRLD,19.0,3,5
+2020-09-18,4,Heartless,Juice WRLD,9.0,3,6
+2020-09-25,3,Heartless,Juice WRLD,4.0,3,7
+2020-10-02,4,Heartless,Juice WRLD,3.0,3,8
+2020-10-09,12,Heartless,Juice WRLD,4.0,3,9
+2020-10-16,13,Heartless,Juice WRLD,12.0,3,10
+2020-10-23,17,Heartless,Juice WRLD,13.0,3,11
+2020-10-30,24,Heartless,Juice WRLD,17.0,3,12
+2020-11-06,28,Heartless,Juice WRLD,24.0,3,13
+2020-11-13,34,Heartless,Juice WRLD,28.0,3,14
+2020-11-20,39,Heartless,Juice WRLD,34.0,3,15
+2020-11-27,44,Heartless,Juice WRLD,39.0,3,16
+2020-12-04,55,Heartless,Juice WRLD,44.0,3,17
+2020-12-11,62,Heartless,Juice WRLD,55.0,3,18
+2020-12-18,65,Heartless,Juice WRLD,62.0,3,19
+2020-12-25,74,Heartless,Juice WRLD,65.0,3,20
+2021-01-01,85,Heartless,Juice WRLD,74.0,3,21
+2021-01-08,91,Heartless,Juice WRLD,85.0,3,22
+2019-08-02,43,Mask Off,Future,,5,1
+2019-08-09,38,Mask Off,Future,43.0,5,2
+2019-08-16,28,Mask Off,Future,38.0,5,3
+2019-08-23,19,Mask Off,Future,28.0,5,4
+2019-08-30,15,Mask Off,Future,19.0,5,5
+2019-09-06,4,Mask Off,Future,15.0,5,6
+2019-09-13,6,Mask Off,Future,4.0,5,7
+2019-09-20,8,Mask Off,Future,6.0,5,8
+2019-09-27,12,Mask Off,Future,8.0,5,9
+2019-10-04,18,Mask Off,Future,12.0,5,10
+2019-10-11,23,Mask Off,Future,18.0,5,11
+2019-10-18,28,Mask Off,Future,23.0,5,12
+2019-10-25,35,Mask Off,Future,28.0,5,13
+2019-11-01,40,Mask Off,Future,35.0,5,14
+2019-11-08,49,Mask Off,Future,40.0,5,15
+2019-11-15,56,Mask Off,Future,49.0,5,16
+2019-11-22,63,Mask Off,Future,56.0,5,17
+2019-11-29,70,Mask Off,Future,63.0,5,18
+2019-12-06,82,Mask Off,Future,70.0,5,19
+2019-12-13,91,Mask Off,Future,82.0,5,20
+2021-05-21,43,Nonstop,Drake,,1,1
+2021-05-28,33,Nonstop,Drake,43.0,1,2
+2021-06-04,25,Nonstop,Drake,33.0,1,3
+2021-06-11,15,Nonstop,Drake,25.0,1,4
+2021-06-18,10,Nonstop,Drake,15.0,1,5
+2021-06-25,3,Nonstop,Drake,10.0,1,6
+2021-07-02,1,Nonstop,Drake,3.0,1,7
+2021-07-09,5,Nonstop,Drake,1.0,1,8
+2021-07-16,10,Nonstop,Drake,5.0,1,9
+2021-07-23,16,Nonstop,Drake,10.0,1,10
+2021-07-30,19,Nonstop,Drake,16.0,1,11
+2021-08-06,27,Nonstop,Drake,19.0,1,12
+2021-08-13,34,Nonstop,Drake,27.0,1,13
+2021-08-20,37,Nonstop,Drake,34.0,1,14
+2021-08-27,46,Nonstop,Drake,37.0,1,15
+2021-09-03,56,Nonstop,Drake,46.0,1,16
+2021-09-10,65,Nonstop,Drake,56.0,1,17
+2021-09-17,71,Nonstop,Drake,65.0,1,18
+2021-09-24,81,Nonstop,Drake,71.0,1,19
+2021-10-01,90,Nonstop,Drake,81.0,1,20
+2019-06-07,40,Despacito,Luis Fonsi,,1,1
+2019-06-14,38,Despacito,Luis Fonsi,40.0,1,2
+2019-06-21,31,Despacito,Luis Fonsi,38.0,1,3
+2019-06-28,27,Despacito,Luis Fonsi,31.0,1,4
+2019-07-05,20,Despacito,Luis Fonsi,27.0,1,5
+2019-07-12,14,Despacito,Luis Fonsi,20.0,1,6
+2019-07-19,11,Despacito,Luis Fonsi,14.0,1,7
+2019-07-26,5,Despacito,Luis Fonsi,11.0,1,8
+2019-08-02,1,Despacito,Luis Fonsi,5.0,1,9
+2019-08-09,1,Despacito,Luis Fonsi,1.0,1,10
+2019-08-16,2,Despacito,Luis Fonsi,1.0,1,11
+2019-08-23,4,Despacito,Luis Fonsi,2.0,1,12
+2019-08-30,7,Despacito,Luis Fonsi,4.0,1,13
+2019-09-06,9,Despacito,Luis Fonsi,7.0,1,14
+2019-09-13,15,Despacito,Luis Fonsi,9.0,1,15
+2019-09-20,16,Despacito,Luis Fonsi,15.0,1,16
+2019-09-27,19,Despacito,Luis Fonsi,16.0,1,17
+2019-10-04,21,Despacito,Luis Fonsi,19.0,1,18
+2019-10-11,25,Despacito,Luis Fonsi,21.0,1,19
+2019-10-18,33,Despacito,Luis Fonsi,25.0,1,20
+2019-10-25,36,Despacito,Luis Fonsi,33.0,1,21
+2019-11-01,39,Despacito,Luis Fonsi,36.0,1,22
+2019-11-08,44,Despacito,Luis Fonsi,39.0,1,23
+2019-11-15,47,Despacito,Luis Fonsi,44.0,1,24
+2019-11-22,56,Despacito,Luis Fonsi,47.0,1,25
+2019-11-29,58,Despacito,Luis Fonsi,56.0,1,26
+2019-12-06,63,Despacito,Luis Fonsi,58.0,1,27
+2019-12-13,72,Despacito,Luis Fonsi,63.0,1,28
+2019-12-20,76,Despacito,Luis Fonsi,72.0,1,29
+2019-12-27,81,Despacito,Luis Fonsi,76.0,1,30
+2020-01-03,87,Despacito,Luis Fonsi,81.0,1,31
+2020-01-10,94,Despacito,Luis Fonsi,87.0,1,32
+2019-11-22,42,I Like It,Cardi B,,1,1
+2019-11-29,35,I Like It,Cardi B,42.0,1,2
+2019-12-06,29,I Like It,Cardi B,35.0,1,3
+2019-12-13,19,I Like It,Cardi B,29.0,1,4
+2019-12-20,14,I Like It,Cardi B,19.0,1,5
+2019-12-27,6,I Like It,Cardi B,14.0,1,6
+2020-01-03,2,I Like It,Cardi B,6.0,1,7
+2020-01-10,2,I Like It,Cardi B,2.0,1,8
+2020-01-17,5,I Like It,Cardi B,2.0,1,9
+2020-01-24,8,I Like It,Cardi B,5.0,1,10
+2020-01-31,10,I Like It,Cardi B,8.0,1,11
+2020-02-07,17,I Like It,Cardi B,10.0,1,12
+2020-02-14,18,I Like It,Cardi B,17.0,1,13
+2020-02-21,27,I Like It,Cardi B,18.0,1,14
+2020-02-28,30,I Like It,Cardi B,27.0,1,15
+2020-03-06,38,I Like It,Cardi B,30.0,1,16
+2020-03-13,41,I Like It,Cardi B,38.0,1,17
+2020-03-20,48,I Like It,Cardi B,41.0,1,18
+2020-03-27,52,I Like It,Cardi B,48.0,1,19
+2020-04-03,60,I Like It,Cardi B,52.0,1,20
+2020-04-10,66,I Like It,Cardi B,60.0,1,21
+2020-04-17,78,I Like It,Cardi B,66.0,1,22
+2020-04-24,83,I Like It,Cardi B,78.0,1,23
+2020-05-01,92,I Like It,Cardi B,83.0,1,24
+2019-08-30,46,Legends,Juice WRLD,,5,1
+2019-09-06,35,Legends,Juice WRLD,46.0,5,2
+2019-09-13,23,Legends,Juice WRLD,35.0,5,3
+2019-09-20,14,Legends,Juice WRLD,23.0,5,4
+2019-09-27,3,Legends,Juice WRLD,14.0,5,5
+2019-10-04,7,Legends,Juice WRLD,3.0,5,6
+2019-10-11,10,Legends,Juice WRLD,7.0,5,7
+2019-10-18,14,Legends,Juice WRLD,10.0,5,8
+2019-10-25,23,Legends,Juice WRLD,14.0,5,9
+2019-11-01,29,Legends,Juice WRLD,23.0,5,10
+2019-11-08,33,Legends,Juice WRLD,29.0,5,11
+2019-11-15,44,Legends,Juice WRLD,33.0,5,12
+2019-11-22,51,Legends,Juice WRLD,44.0,5,13
+2019-11-29,61,Legends,Juice WRLD,51.0,5,14
+2019-12-06,71,Legends,Juice WRLD,61.0,5,15
+2019-12-13,80,Legends,Juice WRLD,71.0,5,16
+2019-12-20,90,Legends,Juice WRLD,80.0,5,17
+2019-05-10,43,Montero,Lil Nas X,,1,1
+2019-05-17,35,Montero,Lil Nas X,43.0,1,2
+2019-05-24,26,Montero,Lil Nas X,35.0,1,3
+2019-05-31,19,Montero,Lil Nas X,26.0,1,4
+2019-06-07,13,Montero,Lil Nas X,19.0,1,5
+2019-06-14,5,Montero,Lil Nas X,13.0,1,6
+2019-06-21,1,Montero,Lil Nas X,5.0,1,7
+2019-06-28,1,Montero,Lil Nas X,1.0,1,8
+2019-07-05,1,Montero,Lil Nas X,1.0,1,9
+2019-07-12,6,Montero,Lil Nas X,1.0,1,10
+2019-07-19,7,Montero,Lil Nas X,6.0,1,11
+2019-07-26,10,Montero,Lil Nas X,7.0,1,12
+2019-08-02,16,Montero,Lil Nas X,10.0,1,13
+2019-08-09,22,Montero,Lil Nas X,16.0,1,14
+2019-08-16,26,Montero,Lil Nas X,22.0,1,15
+2019-08-23,28,Montero,Lil Nas X,26.0,1,16
+2019-08-30,34,Montero,Lil Nas X,28.0,1,17
+2019-09-06,36,Montero,Lil Nas X,34.0,1,18
+2019-09-13,41,Montero,Lil Nas X,36.0,1,19
+2019-09-20,49,Montero,Lil Nas X,41.0,1,20
+2019-09-27,54,Montero,Lil Nas X,49.0,1,21
+2019-10-04,61,Montero,Lil Nas X,54.0,1,22
+2019-10-11,68,Montero,Lil Nas X,61.0,1,23
+2019-10-18,72,Montero,Lil Nas X,68.0,1,24
+2019-10-25,81,Montero,Lil Nas X,72.0,1,25
+2019-11-01,84,Montero,Lil Nas X,81.0,1,26
+2019-11-08,93,Montero,Lil Nas X,84.0,1,27
+2019-09-27,42,Stuck with U,Ariana Grande,,1,1
+2019-10-04,33,Stuck with U,Ariana Grande,42.0,1,2
+2019-10-11,22,Stuck with U,Ariana Grande,33.0,1,3
+2019-10-18,13,Stuck with U,Ariana Grande,22.0,1,4
+2019-10-25,1,Stuck with U,Ariana Grande,13.0,1,5
+2019-11-01,1,Stuck with U,Ariana Grande,1.0,1,6
+2019-11-08,7,Stuck with U,Ariana Grande,1.0,1,7
+2019-11-15,11,Stuck with U,Ariana Grande,7.0,1,8
+2019-11-22,15,Stuck with U,Ariana Grande,11.0,1,9
+2019-11-29,23,Stuck with U,Ariana Grande,15.0,1,10
+2019-12-06,29,Stuck with U,Ariana Grande,23.0,1,11
+2019-12-13,38,Stuck with U,Ariana Grande,29.0,1,12
+2019-12-20,45,Stuck with U,Ariana Grande,38.0,1,13
+2019-12-27,51,Stuck with U,Ariana Grande,45.0,1,14
+2020-01-03,58,Stuck with U,Ariana Grande,51.0,1,15
+2020-01-10,70,Stuck with U,Ariana Grande,58.0,1,16
+2020-01-17,77,Stuck with U,Ariana Grande,70.0,1,17
+2020-01-24,88,Stuck with U,Ariana Grande,77.0,1,18
+2020-12-18,40,Permission to Dance,BTS,,1,1
+2020-12-25,33,Permission to Dance,BTS,40.0,1,2
+2021-01-01,22,Permission to Dance,BTS,33.0,1,3
+2021-01-08,11,Permission to Dance,BTS,22.0,1,4
+2021-01-15,1,Permission to Dance,BTS,11.0,1,5
+2021-01-22,4,Permission to Dance,BTS,1.0,1,6
+2021-01-29,5,Permission to Dance,BTS,4.0,1,7
+2021-02-05,15,Permission to Dance,BTS,5.0,1,8
+2021-02-12,18,Permission to Dance,BTS,15.0,1,9
+2021-02-19,26,Permission to Dance,BTS,18.0,1,10
+2021-02-26,35,Permission to Dance,BTS,26.0,1,11
+2021-03-05,43,Permission to Dance,BTS,35.0,1,12
+2021-03-12,53,Permission to Dance,BTS,43.0,1,13
+2021-03-19,66,Permission to Dance,BTS,53.0,1,14
+2021-03-26,75,Permission to Dance,BTS,66.0,1,15
+2021-04-02,89,Permission to Dance,BTS,75.0,1,16
+2019-05-24,76,Suicidal Thoughts,YNW Melly,,35,1
+2019-05-31,65,Suicidal Thoughts,YNW Melly,76.0,35,2
+2019-06-07,54,Suicidal Thoughts,YNW Melly,65.0,35,3
+2019-06-14,44,Suicidal Thoughts,YNW Melly,54.0,35,4
+2019-06-21,37,Suicidal Thoughts,YNW Melly,44.0,35,5
+2019-06-28,38,Suicidal Thoughts,YNW Melly,37.0,35,6
+2019-07-05,36,Suicidal Thoughts,YNW Melly,38.0,35,7
+2019-07-12,39,Suicidal Thoughts,YNW Melly,36.0,35,8
+2019-07-19,42,Suicidal Thoughts,YNW Melly,39.0,35,9
+2019-07-26,50,Suicidal Thoughts,YNW Melly,42.0,35,10
+2019-08-02,51,Suicidal Thoughts,YNW Melly,50.0,35,11
+2019-08-09,55,Suicidal Thoughts,YNW Melly,51.0,35,12
+2019-08-16,63,Suicidal Thoughts,YNW Melly,55.0,35,13
+2019-08-23,66,Suicidal Thoughts,YNW Melly,63.0,35,14
+2019-08-30,73,Suicidal Thoughts,YNW Melly,66.0,35,15
+2019-09-06,82,Suicidal Thoughts,YNW Melly,73.0,35,16
+2019-09-13,87,Suicidal Thoughts,YNW Melly,82.0,35,17
+2019-09-20,93,Suicidal Thoughts,YNW Melly,87.0,35,18
+2020-01-03,47,Heat Waves,Glass Animals,,5,1
+2020-01-10,39,Heat Waves,Glass Animals,47.0,5,2
+2020-01-17,34,Heat Waves,Glass Animals,39.0,5,3
+2020-01-24,30,Heat Waves,Glass Animals,34.0,5,4
+2020-01-31,25,Heat Waves,Glass Animals,30.0,5,5
+2020-02-07,20,Heat Waves,Glass Animals,25.0,5,6
+2020-02-14,20,Heat Waves,Glass Animals,20.0,5,7
+2020-02-21,11,Heat Waves,Glass Animals,20.0,5,8
+2020-02-28,9,Heat Waves,Glass Animals,11.0,5,9
+2020-03-06,5,Heat Waves,Glass Animals,9.0,5,10
+2020-03-13,5,Heat Waves,Glass Animals,5.0,5,11
+2020-03-20,8,Heat Waves,Glass Animals,5.0,5,12
+2020-03-27,7,Heat Waves,Glass Animals,8.0,5,13
+2020-04-03,10,Heat Waves,Glass Animals,7.0,5,14
+2020-04-10,9,Heat Waves,Glass Animals,10.0,5,15
+2020-04-17,14,Heat Waves,Glass Animals,9.0,5,16
+2020-04-24,15,Heat Waves,Glass Animals,14.0,5,17
+2020-05-01,17,Heat Waves,Glass Animals,15.0,5,18
+2020-05-08,23,Heat Waves,Glass Animals,17.0,5,19
+2020-05-15,24,Heat Waves,Glass Animals,23.0,5,20
+2020-05-22,27,Heat Waves,Glass Animals,24.0,5,21
+2020-05-29,29,Heat Waves,Glass Animals,27.0,5,22
+2020-06-05,35,Heat Waves,Glass Animals,29.0,5,23
+2020-06-12,38,Heat Waves,Glass Animals,35.0,5,24
+2020-06-19,38,Heat Waves,Glass Animals,38.0,5,25
+2020-06-26,43,Heat Waves,Glass Animals,38.0,5,26
+2020-07-03,46,Heat Waves,Glass Animals,43.0,5,27
+2020-07-10,52,Heat Waves,Glass Animals,46.0,5,28
+2020-07-17,55,Heat Waves,Glass Animals,52.0,5,29
+2020-07-24,57,Heat Waves,Glass Animals,55.0,5,30
+2020-07-31,65,Heat Waves,Glass Animals,57.0,5,31
+2020-08-07,66,Heat Waves,Glass Animals,65.0,5,32
+2020-08-14,72,Heat Waves,Glass Animals,66.0,5,33
+2020-08-21,77,Heat Waves,Glass Animals,72.0,5,34
+2020-08-28,79,Heat Waves,Glass Animals,77.0,5,35
+2020-09-04,83,Heat Waves,Glass Animals,79.0,5,36
+2020-09-11,90,Heat Waves,Glass Animals,83.0,5,37
+2020-09-18,96,Heat Waves,Glass Animals,90.0,5,38
+2019-06-21,42,Fancy Like,Walker Hayes,,3,1
+2019-06-28,36,Fancy Like,Walker Hayes,42.0,3,2
+2019-07-05,34,Fancy Like,Walker Hayes,36.0,3,3
+2019-07-12,30,Fancy Like,Walker Hayes,34.0,3,4
+2019-07-19,25,Fancy Like,Walker Hayes,30.0,3,5
+2019-07-26,18,Fancy Like,Walker Hayes,25.0,3,6
+2019-08-02,14,Fancy Like,Walker Hayes,18.0,3,7
+2019-08-09,6,Fancy Like,Walker Hayes,14.0,3,8
+2019-08-16,1,Fancy Like,Walker Hayes,6.0,3,9
+2019-08-23,5,Fancy Like,Walker Hayes,1.0,3,10
+2019-08-30,7,Fancy Like,Walker Hayes,5.0,3,11
+2019-09-06,6,Fancy Like,Walker Hayes,7.0,3,12
+2019-09-13,11,Fancy Like,Walker Hayes,6.0,3,13
+2019-09-20,11,Fancy Like,Walker Hayes,11.0,3,14
+2019-09-27,13,Fancy Like,Walker Hayes,11.0,3,15
+2019-10-04,17,Fancy Like,Walker Hayes,13.0,3,16
+2019-10-11,20,Fancy Like,Walker Hayes,17.0,3,17
+2019-10-18,25,Fancy Like,Walker Hayes,20.0,3,18
+2019-10-25,31,Fancy Like,Walker Hayes,25.0,3,19
+2019-11-01,32,Fancy Like,Walker Hayes,31.0,3,20
+2019-11-08,35,Fancy Like,Walker Hayes,32.0,3,21
+2019-11-15,42,Fancy Like,Walker Hayes,35.0,3,22
+2019-11-22,45,Fancy Like,Walker Hayes,42.0,3,23
+2019-11-29,52,Fancy Like,Walker Hayes,45.0,3,24
+2019-12-06,55,Fancy Like,Walker Hayes,52.0,3,25
+2019-12-13,58,Fancy Like,Walker Hayes,55.0,3,26
+2019-12-20,66,Fancy Like,Walker Hayes,58.0,3,27
+2019-12-27,72,Fancy Like,Walker Hayes,66.0,3,28
+2020-01-03,75,Fancy Like,Walker Hayes,72.0,3,29
+2020-01-10,81,Fancy Like,Walker Hayes,75.0,3,30
+2020-01-17,90,Fancy Like,Walker Hayes,81.0,3,31
+2020-01-24,93,Fancy Like,Walker Hayes,90.0,3,32
+2019-03-01,43,abcdefu,GAYLE,,2,1
+2019-03-08,35,abcdefu,GAYLE,43.0,2,2
+2019-03-15,29,abcdefu,GAYLE,35.0,2,3
+2019-03-22,21,abcdefu,GAYLE,29.0,2,4
+2019-03-29,15,abcdefu,GAYLE,21.0,2,5
+2019-04-05,10,abcdefu,GAYLE,15.0,2,6
+2019-04-12,3,abcdefu,GAYLE,10.0,2,7
+2019-04-19,3,abcdefu,GAYLE,3.0,2,8
+2019-04-26,5,abcdefu,GAYLE,3.0,2,9
+2019-05-03,8,abcdefu,GAYLE,5.0,2,10
+2019-05-10,10,abcdefu,GAYLE,8.0,2,11
+2019-05-17,17,abcdefu,GAYLE,10.0,2,12
+2019-05-24,20,abcdefu,GAYLE,17.0,2,13
+2019-05-31,26,abcdefu,GAYLE,20.0,2,14
+2019-06-07,31,abcdefu,GAYLE,26.0,2,15
+2019-06-14,38,abcdefu,GAYLE,31.0,2,16
+2019-06-21,44,abcdefu,GAYLE,38.0,2,17
+2019-06-28,50,abcdefu,GAYLE,44.0,2,18
+2019-07-05,54,abcdefu,GAYLE,50.0,2,19
+2019-07-12,62,abcdefu,GAYLE,54.0,2,20
+2019-07-19,68,abcdefu,GAYLE,62.0,2,21
+2019-07-26,77,abcdefu,GAYLE,68.0,2,22
+2019-08-02,83,abcdefu,GAYLE,77.0,2,23
+2019-08-09,92,abcdefu,GAYLE,83.0,2,24
+2019-04-12,42,All Too Well (10 Min Version),Taylor Swift,,1,1
+2019-04-19,28,All Too Well (10 Min Version),Taylor Swift,42.0,1,2
+2019-04-26,13,All Too Well (10 Min Version),Taylor Swift,28.0,1,3
+2019-05-03,1,All Too Well (10 Min Version),Taylor Swift,13.0,1,4
+2019-05-10,2,All Too Well (10 Min Version),Taylor Swift,1.0,1,5
+2019-05-17,8,All Too Well (10 Min Version),Taylor Swift,2.0,1,6
+2019-05-24,15,All Too Well (10 Min Version),Taylor Swift,8.0,1,7
+2019-05-31,23,All Too Well (10 Min Version),Taylor Swift,15.0,1,8
+2019-06-07,30,All Too Well (10 Min Version),Taylor Swift,23.0,1,9
+2019-06-14,40,All Too Well (10 Min Version),Taylor Swift,30.0,1,10
+2019-06-21,53,All Too Well (10 Min Version),Taylor Swift,40.0,1,11
+2019-06-28,62,All Too Well (10 Min Version),Taylor Swift,53.0,1,12
+2019-07-05,76,All Too Well (10 Min Version),Taylor Swift,62.0,1,13
+2019-07-12,85,All Too Well (10 Min Version),Taylor Swift,76.0,1,14
+2019-12-13,47,Cold Heart,Elton John,,8,1
+2019-12-20,38,Cold Heart,Elton John,47.0,8,2
+2019-12-27,26,Cold Heart,Elton John,38.0,8,3
+2020-01-03,18,Cold Heart,Elton John,26.0,8,4
+2020-01-10,8,Cold Heart,Elton John,18.0,8,5
+2020-01-17,10,Cold Heart,Elton John,8.0,8,6
+2020-01-24,13,Cold Heart,Elton John,10.0,8,7
+2020-01-31,17,Cold Heart,Elton John,13.0,8,8
+2020-02-07,24,Cold Heart,Elton John,17.0,8,9
+2020-02-14,28,Cold Heart,Elton John,24.0,8,10
+2020-02-21,33,Cold Heart,Elton John,28.0,8,11
+2020-02-28,38,Cold Heart,Elton John,33.0,8,12
+2020-03-06,49,Cold Heart,Elton John,38.0,8,13
+2020-03-13,54,Cold Heart,Elton John,49.0,8,14
+2020-03-20,63,Cold Heart,Elton John,54.0,8,15
+2020-03-27,72,Cold Heart,Elton John,63.0,8,16
+2020-04-03,83,Cold Heart,Elton John,72.0,8,17
+2020-04-10,91,Cold Heart,Elton John,83.0,8,18
+2021-03-19,71,Running Up That Hill,Kate Bush,,30,1
+2021-03-26,59,Running Up That Hill,Kate Bush,71.0,30,2
+2021-04-02,52,Running Up That Hill,Kate Bush,59.0,30,3
+2021-04-09,42,Running Up That Hill,Kate Bush,52.0,30,4
+2021-04-16,31,Running Up That Hill,Kate Bush,42.0,30,5
+2021-04-23,32,Running Up That Hill,Kate Bush,31.0,30,6
+2021-04-30,32,Running Up That Hill,Kate Bush,32.0,30,7
+2021-05-07,36,Running Up That Hill,Kate Bush,32.0,30,8
+2021-05-14,43,Running Up That Hill,Kate Bush,36.0,30,9
+2021-05-21,48,Running Up That Hill,Kate Bush,43.0,30,10
+2021-05-28,56,Running Up That Hill,Kate Bush,48.0,30,11
+2021-06-04,63,Running Up That Hill,Kate Bush,56.0,30,12
+2021-06-11,67,Running Up That Hill,Kate Bush,63.0,30,13
+2021-06-18,74,Running Up That Hill,Kate Bush,67.0,30,14
+2021-06-25,81,Running Up That Hill,Kate Bush,74.0,30,15
+2021-07-02,91,Running Up That Hill,Kate Bush,81.0,30,16
+2021-02-26,63,Ghost,Justin Bieber,,25,1
+2021-03-05,57,Ghost,Justin Bieber,63.0,25,2
+2021-03-12,48,Ghost,Justin Bieber,57.0,25,3
+2021-03-19,41,Ghost,Justin Bieber,48.0,25,4
+2021-03-26,34,Ghost,Justin Bieber,41.0,25,5
+2021-04-02,26,Ghost,Justin Bieber,34.0,25,6
+2021-04-09,27,Ghost,Justin Bieber,26.0,25,7
+2021-04-16,30,Ghost,Justin Bieber,27.0,25,8
+2021-04-23,30,Ghost,Justin Bieber,30.0,25,9
+2021-04-30,34,Ghost,Justin Bieber,30.0,25,10
+2021-05-07,41,Ghost,Justin Bieber,34.0,25,11
+2021-05-14,41,Ghost,Justin Bieber,41.0,25,12
+2021-05-21,49,Ghost,Justin Bieber,41.0,25,13
+2021-05-28,55,Ghost,Justin Bieber,49.0,25,14
+2021-06-04,57,Ghost,Justin Bieber,55.0,25,15
+2021-06-11,65,Ghost,Justin Bieber,57.0,25,16
+2021-06-18,72,Ghost,Justin Bieber,65.0,25,17
+2021-06-25,77,Ghost,Justin Bieber,72.0,25,18
+2021-07-02,87,Ghost,Justin Bieber,77.0,25,19
+2021-07-09,91,Ghost,Justin Bieber,87.0,25,20
+2019-11-22,55,My Universe,Coldplay,,15,1
+2019-11-29,43,My Universe,Coldplay,55.0,15,2
+2019-12-06,34,My Universe,Coldplay,43.0,15,3
+2019-12-13,26,My Universe,Coldplay,34.0,15,4
+2019-12-20,16,My Universe,Coldplay,26.0,15,5
+2019-12-27,14,My Universe,Coldplay,16.0,15,6
+2020-01-03,19,My Universe,Coldplay,14.0,15,7
+2020-01-10,24,My Universe,Coldplay,19.0,15,8
+2020-01-17,28,My Universe,Coldplay,24.0,15,9
+2020-01-24,35,My Universe,Coldplay,28.0,15,10
+2020-01-31,37,My Universe,Coldplay,35.0,15,11
+2020-02-07,45,My Universe,Coldplay,37.0,15,12
+2020-02-14,50,My Universe,Coldplay,45.0,15,13
+2020-02-21,58,My Universe,Coldplay,50.0,15,14
+2020-02-28,67,My Universe,Coldplay,58.0,15,15
+2020-03-06,76,My Universe,Coldplay,67.0,15,16
+2020-03-13,81,My Universe,Coldplay,76.0,15,17
+2020-03-20,92,My Universe,Coldplay,81.0,15,18
+2021-05-07,40,Butter,BTS,,1,1
+2021-05-14,32,Butter,BTS,40.0,1,2
+2021-05-21,26,Butter,BTS,32.0,1,3
+2021-05-28,16,Butter,BTS,26.0,1,4
+2021-06-04,11,Butter,BTS,16.0,1,5
+2021-06-11,3,Butter,BTS,11.0,1,6
+2021-06-18,3,Butter,BTS,3.0,1,7
+2021-06-25,4,Butter,BTS,3.0,1,8
+2021-07-02,9,Butter,BTS,4.0,1,9
+2021-07-09,14,Butter,BTS,9.0,1,10
+2021-07-16,14,Butter,BTS,14.0,1,11
+2021-07-23,19,Butter,BTS,14.0,1,12
+2021-07-30,26,Butter,BTS,19.0,1,13
+2021-08-06,31,Butter,BTS,26.0,1,14
+2021-08-13,37,Butter,BTS,31.0,1,15
+2021-08-20,47,Butter,BTS,37.0,1,16
+2021-08-27,51,Butter,BTS,47.0,1,17
+2021-09-03,60,Butter,BTS,51.0,1,18
+2021-09-10,68,Butter,BTS,60.0,1,19
+2021-09-17,76,Butter,BTS,68.0,1,20
+2021-09-24,82,Butter,BTS,76.0,1,21
+2021-10-01,92,Butter,BTS,82.0,1,22
+2021-01-08,45,Adore You,Harry Styles,,6,1
+2021-01-15,39,Adore You,Harry Styles,45.0,6,2
+2021-01-22,28,Adore You,Harry Styles,39.0,6,3
+2021-01-29,23,Adore You,Harry Styles,28.0,6,4
+2021-02-05,16,Adore You,Harry Styles,23.0,6,5
+2021-02-12,6,Adore You,Harry Styles,16.0,6,6
+2021-02-19,8,Adore You,Harry Styles,6.0,6,7
+2021-02-26,8,Adore You,Harry Styles,8.0,6,8
+2021-03-05,11,Adore You,Harry Styles,8.0,6,9
+2021-03-12,17,Adore You,Harry Styles,11.0,6,10
+2021-03-19,20,Adore You,Harry Styles,17.0,6,11
+2021-03-26,26,Adore You,Harry Styles,20.0,6,12
+2021-04-02,30,Adore You,Harry Styles,26.0,6,13
+2021-04-09,36,Adore You,Harry Styles,30.0,6,14
+2021-04-16,44,Adore You,Harry Styles,36.0,6,15
+2021-04-23,47,Adore You,Harry Styles,44.0,6,16
+2021-04-30,53,Adore You,Harry Styles,47.0,6,17
+2021-05-07,61,Adore You,Harry Styles,53.0,6,18
+2021-05-14,67,Adore You,Harry Styles,61.0,6,19
+2021-05-21,74,Adore You,Harry Styles,67.0,6,20
+2021-05-28,83,Adore You,Harry Styles,74.0,6,21
+2021-06-04,90,Adore You,Harry Styles,83.0,6,22
+2015-01-02,3,God's Plan,Drake,,1,1
+2015-01-09,3,God's Plan,Drake,,1,1
+2015-01-16,3,God's Plan,Drake,,1,1
+2015-01-23,3,God's Plan,Drake,,1,1
+2015-01-02,3,Sunflower,Post Malone,,1,1
+2015-01-09,3,Sunflower,Post Malone,,1,1
+2015-01-16,3,Sunflower,Post Malone,,1,1
+2015-01-23,3,Sunflower,Post Malone,,1,1
+2015-01-02,3,7 Rings,Ariana Grande,,1,1
+2015-01-09,3,7 Rings,Ariana Grande,,1,1
+2015-01-16,3,7 Rings,Ariana Grande,,1,1
+2015-01-23,3,7 Rings,Ariana Grande,,1,1
+2015-01-02,3,Old Town Road,Lil Nas X,,1,1
+2015-01-09,3,Old Town Road,Lil Nas X,,1,1
+2015-01-16,3,Old Town Road,Lil Nas X,,1,1
+2015-01-23,3,Old Town Road,Lil Nas X,,1,1
+2015-01-02,3,Blinding Lights,The Weeknd,,1,1
+2015-01-09,3,Blinding Lights,The Weeknd,,1,1
+2015-01-16,3,Blinding Lights,The Weeknd,,1,1
+2015-01-23,3,Blinding Lights,The Weeknd,,1,1

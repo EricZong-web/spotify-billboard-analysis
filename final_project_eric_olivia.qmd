@@ -1,0 +1,276 @@
+---
+title: "TikTok Virality & Spotify Streaming Success"
+author: "Eric Zong, Olivia Qiao"
+date: "March 4, 2026"
+format: html
+---
+
+```{r, message=FALSE, warning=FALSE}
+# loading all the libraries we need for this project
+library(dplyr)
+library(readr)
+library(stringr)
+library(ggplot2)
+library(plotly)  # for interactive visualizations
+```
+
+## Loading and Cleaning the Data
+
+We're loading in the same datasets from Deliverable 2 and doing the same cleaning
+and joining steps so everything is ready for our analysis.
+
+```{r, message=FALSE}
+spotify <- read_csv("charts.csv")
+
+# filtering to just US top 200 charts and cleaning up the title/artist columns
+# so we can match them with billboard later
+spotify_clean <- spotify %>%
+  filter(region == "United States", chart == "top200") %>%
+  mutate(
+    title_clean = str_to_lower(str_trim(title)),
+    artist_clean = str_to_lower(str_trim(artist))
+  ) %>%
+  select(title, artist, rank, date, streams, title_clean, artist_clean)
+
+billboard <- read_csv("billboard_charts.csv")
+
+# same cleaning for billboard -- lowercase and trimmed so the join works properly
+billboard_clean <- billboard %>%
+  filter(date >= as.Date("2017-01-01")) %>%
+  mutate(
+    title_clean = str_to_lower(str_trim(song)),
+    artist_clean = str_to_lower(str_trim(artist))
+  ) %>%
+  select(song, artist, rank, date, `last-week`, `peak-rank`,
+         `weeks-on-board`, title_clean, artist_clean)
+```
+
+```{r}
+# joining the two datasets on title, artist, and date
+combined <- spotify_clean %>%
+  inner_join(
+    billboard_clean,
+    by = c("title_clean", "artist_clean", "date"),
+    suffix = c("_spotify", "_billboard")
+  )
+
+# renaming the hyphenated columns so they're easier to work with
+combined <- combined %>%
+  rename(
+    weeks_on_board = `weeks-on-board`,
+    last_week      = `last-week`,
+    peak_rank      = `peak-rank`
+  )
+
+# adding streaming tier and rank difference columns for analysis
+combined <- combined %>%
+  mutate(
+    stream_tier = case_when(
+      streams < 1000000 ~ "Low",
+      streams < 3000000 ~ "Medium",
+      TRUE              ~ "High"
+    ),
+    rank_diff = rank_billboard - rank_spotify,
+    stream_tier = factor(stream_tier, levels = c("Low", "Medium", "High"))
+  )
+
+nrow(combined)
+```
+
+## Research Questions
+
+Here are the three research questions we came up with for our merged dataset:
+
+**1. Does higher Spotify streaming volume predict better Billboard Hot 100
+performance?**
+
+Basically we want to know if songs that get a ton of streams on Spotify also tend
+to chart higher on Billboard. If TikTok-driven streaming spikes actually translate
+to mainstream success, we'd expect high-streaming songs to also have good Billboard
+ranks.
+
+**2. Do songs with big rank differences between Spotify and Billboard represent
+"streaming-only" hits?**
+
+We noticed from our `rank_diff` column that some songs do way better on Spotify
+than Billboard or the other way around. We want to look into what makes these
+songs different and whether the ones that only do well on Spotify are maybe more
+viral and TikTok driven while the Billboard-heavy ones are getting more radio play.
+
+**3. How does Spotify streaming volume relate to how long a song stays on the
+Billboard Hot 100?**
+
+This one is about whether songs with tons of streams also stick around on Billboard
+for a long time, or if viral hits just spike and then disappear. This is probably
+the most important question for our project since we're trying to figure out if
+virality actually leads to lasting success.
+
+---
+
+## Visualization 1: Streaming Tier vs. Billboard Rank
+
+The visualization below is for **Research Question 1**. We're comparing Billboard
+rank distributions across three streaming tiers to see if more streams = better
+Billboard performance.
+
+```{r, fig.width=8, fig.height=5.5}
+# building the ggplot first, then converting to plotly so it's interactive
+p1 <- ggplot(combined, aes(x = stream_tier, y = rank_billboard,
+                            fill = stream_tier,
+                            text = paste("Song:", title,
+                                         "<br>Artist:", artist_spotify,
+                                         "<br>Streams:", scales::comma(streams),
+                                         "<br>Billboard Rank:", rank_billboard))) +
+  geom_boxplot(alpha = 0.75, outlier.alpha = 0.2, outlier.size = 1.2) +
+  scale_fill_manual(values = c("Low" = "#3498db",
+                                "Medium" = "#e67e22",
+                                "High" = "#e74c3c")) +
+  scale_y_reverse() +
+  labs(
+    title = "Billboard Hot 100 Rank by Spotify Streaming Tier",
+    x = "Spotify Weekly Streaming Tier",
+    y = "Billboard Hot 100 Rank (1 = best)"
+  ) +
+  theme_minimal() +
+  theme(legend.position = "none")
+
+# ggplotly makes it interactive -- hover over to see song details
+ggplotly(p1, tooltip = "text")
+```
+
+From the box plot we can see that songs with higher streaming tiers tend to have
+better Billboard ranks, meaning a lower number is a better rank. The "High" tier
+songs have a noticeably better median rank compared to the "Low" tier. But there's
+still a lot of spread in each group, which tells us streaming isn't the only thing
+that matters for Billboard success and stuff like radio play and sales probably
+plays a role too. This makes sense with what we talked about in our earlier
+deliverables about how Billboard uses a mix of factors, not just streaming numbers.
+
+---
+
+## Visualization 2: Rank Difference Between Spotify and Billboard
+
+This visualization is for **Research Question 2**. We're using `rank_diff`,
+which is Billboard rank minus Spotify rank, to identify songs that perform really
+differently on the two platforms. A high positive `rank_diff` means the song
+ranks much better on Spotify than Billboard, which suggests it might be a
+streaming-driven or TikTok-viral hit that isn't getting the same crossover
+radio and sales success. A negative `rank_diff` means the song does better on
+Billboard than it does on Spotify.
+
+```{r, fig.width=9, fig.height=5.5}
+# adding a column to label which platform the song favors
+# positive rank_diff = song does better on Spotify (lower spotify rank number)
+# negative rank_diff = song does better on Billboard
+combined <- combined %>%
+  mutate(
+    platform_favor = case_when(
+      rank_diff > 20  ~ "Spotify-Dominant",
+      rank_diff < -20 ~ "Billboard-Dominant",
+      TRUE            ~ "Similar on Both"
+    )
+  )
+
+p2 <- ggplot(combined, aes(x = streams / 1e6, y = rank_diff,
+                            color = platform_favor,
+                            text = paste("Song:", title,
+                                         "<br>Artist:", artist_spotify,
+                                         "<br>Streams (M):", round(streams / 1e6, 2),
+                                         "<br>Rank Diff:", rank_diff,
+                                         "<br>Favors:", platform_favor))) +
+  geom_point(alpha = 0.45, size = 1.8) +
+  geom_hline(yintercept = 0, linetype = "dashed", color = "gray40") +
+  scale_color_manual(values = c(
+    "Spotify-Dominant"   = "#1db954",
+    "Billboard-Dominant" = "#f39c12",
+    "Similar on Both"    = "#95a5a6"
+  )) +
+  labs(
+    title = "Rank Difference (Billboard - Spotify) vs. Spotify Streams",
+    x = "Spotify Streams (in millions)",
+    y = "Rank Difference (Billboard − Spotify)",
+    color = "Platform Advantage"
+  ) +
+  theme_minimal()
+
+ggplotly(p2, tooltip = "text")
+```
+
+What's interesting here is that the Spotify-Dominant songs shown in green tend to
+cluster in the higher stream ranges, which supports our hypothesis that TikTok-viral
+songs get a ton of streams but don't always cross over to Billboard success. The
+songs near zero are ones where both charts basically agree on the song's popularity,
+which suggests those are more traditionally successful across all platforms. The
+Billboard-Dominant songs tend to have lower stream counts, which makes sense since
+they're probably getting their success from radio and sales more than digital
+streaming.
+
+---
+
+## Visualization 3: Streaming Volume vs. Longevity on Billboard
+
+This visualization is for **Research Question 3**. We're looking at whether songs
+with higher streaming numbers actually stay on the Billboard Hot 100 longer, or if
+they spike and disappear. To do this we're plotting average streams against weeks
+on board and grouping everything by streaming tier.
+
+```{r, fig.width=9, fig.height=5.5}
+# grouping by title and artist to get each unique song's stats
+# taking the max weeks on board and average streams per song
+song_longevity <- combined %>%
+  group_by(title, artist_spotify, stream_tier) %>%
+  summarise(
+    avg_streams    = mean(streams, na.rm = TRUE),
+    max_weeks      = max(weeks_on_board, na.rm = TRUE),
+    .groups = "drop"
+  ) %>%
+  filter(max_weeks > 0)
+
+p3 <- ggplot(song_longevity, aes(x = avg_streams / 1e6, y = max_weeks,
+                                  color = stream_tier,
+                                  text = paste("Song:", title,
+                                               "<br>Artist:", artist_spotify,
+                                               "<br>Avg Streams (M):", round(avg_streams / 1e6, 2),
+                                               "<br>Max Weeks on Billboard:", max_weeks,
+                                               "<br>Tier:", stream_tier))) +
+  geom_point(alpha = 0.5, size = 2) +
+  geom_smooth(method = "lm", se = FALSE, linewidth = 0.8) +
+  scale_color_manual(values = c("Low" = "#3498db",
+                                 "Medium" = "#e67e22",
+                                 "High" = "#e74c3c")) +
+  labs(
+    title = "Spotify Streaming Volume vs. Weeks on Billboard Hot 100",
+    x = "Average Weekly Streams (in millions)",
+    y = "Max Weeks on Billboard Hot 100",
+    color = "Streaming Tier"
+  ) +
+  theme_minimal()
+
+ggplotly(p3, tooltip = "text")
+```
+
+The trend lines tell a pretty clear story and higher streaming volume is positively
+associated with longer Billboard presence across all three tiers. This is probably
+the most interesting finding for our project because it suggests that virality,
+which we're measuring through streaming, doesn't just produce short-lived spikes.
+Songs in the High tier tend to stick around on the charts longer on average, which
+pushes back a little on the idea that TikTok-driven hits are just a one week wonder.
+That said, there's still a lot of spread, so some high-streaming songs do fall off
+pretty fast, probably when they were driven by a specific viral moment rather than
+broader sustained interest.
+
+---
+
+## Conclusion
+
+Overall our analysis shows that Spotify streaming volume has a meaningful
+relationship with Billboard Hot 100 performance, but it's not the only factor.
+High-streaming songs tend to have better Billboard ranks as we found in research
+question 1, but there's a notable group of songs that do way better on Spotify
+than Billboard which is consistent with the TikTok-viral streaming-only hit pattern
+we were investigating in research question 2. Most importantly, higher streaming
+volume is associated with longer chart longevity as we showed in research question
+3, which suggests that when virality translates to genuine listener engagement it
+can produce lasting mainstream success and not just a one-time spike. This project
+gave us a clearer picture of how digital streaming platforms and traditional chart
+metrics interact in the modern music industry.
